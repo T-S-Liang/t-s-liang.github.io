@@ -80,8 +80,8 @@ publications:
         - { label: "ECCV 2026 HuMoWM Workshop", url: "https://human-motion-world-model.github.io/", icon: fa-users }
         - {
             label: "HF downloads / mo",
-            url: "https://huggingface.co/Comfy-Org/SDPose",
-            mark_text: "81.8k",
+            url: "https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose",
+            mark_text: "209k",
             mark_kind: downloads,
             hf_model: "Comfy-Org/SDPose",
             title: "Comfy-Org/SDPose · downloads last month on Hugging Face",
@@ -89,10 +89,10 @@ publications:
           }
         - {
             label: "Aggregated downloads",
-            url: "https://modelpulse.ifsp.dev/model/teemosliang/SDPose-Wholebody",
-            mark_text: "295.8k",
+            url: "https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose",
+            mark_text: "648k",
             mark_kind: downloads,
-            pulse_model: "teemosliang/SDPose-Wholebody",
+            pulse_model: "Comfy-Org/SDPose",
             pulse_field: "fam_all",
             title: "SDPose family · aggregated downloads all time via Model Pulse",
             blank: true

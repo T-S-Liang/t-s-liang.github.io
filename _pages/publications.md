@@ -355,40 +355,8 @@ author_profile: false
       <b>2. "SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation"</b>,
       <br>
       <u>Shuang Liang</u>†, Jing He†, Lejun Liao, Chuanmeizhi Wang, Guo Zhang, Yingcong Chen and Yuan Yuan*.
-      <div class="resource-links">
-        <a class="resource-pill" href="/files/SDPose.pdf">
-          <span class="resource-pill__mark resource-pill__mark--pdf">PDF</span>
-          <span>PDF</span>
-        </a>
-        <a class="resource-pill" href="https://github.com/T-S-Liang/SDPose-OOD">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/github" alt="GitHub logo"></span>
-          <span>Code</span>
-        </a>
-        <a class="resource-pill" href="https://arxiv.org/abs/2509.24980">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo"></span>
-          <span>arXiv</span>
-        </a>
-        <a class="resource-pill" href="https://t-s-liang.github.io/SDPose">
-          <span class="resource-pill__mark"><i class="fa fa-window-maximize" aria-hidden="true"></i></span>
-          <span>Project Page</span>
-        </a>
-        <a class="resource-pill" href="https://huggingface.co/spaces/teemosliang/SDPose">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face logo"></span>
-          <span>Demo</span>
-        </a>
-        <a class="resource-pill" href="https://docs.comfy.org/tutorials/utility/pose-detection-sdpose">
-          <span class="resource-pill__mark"><img src="/images/comfy-symbol.svg" alt="ComfyUI icon"></span>
-          <span>ComfyUI</span>
-        </a>
-        <a class="resource-pill" href="https://human-motion-world-model.github.io/">
-          <span class="resource-pill__mark"><i class="fa fa-users" aria-hidden="true"></i></span>
-          <span>ECCV 2026 HuMoWM Workshop</span>
-        </a>
-        <a class="resource-pill" href="https://huggingface.co/Comfy-Org/SDPose" target="_blank" rel="noopener" title="Comfy-Org/SDPose · downloads last month on Hugging Face">
-          <span class="resource-pill__mark resource-pill__mark--downloads" data-hf-downloads="Comfy-Org/SDPose">81.8k</span>
-          <span>HF downloads / mo</span>
-        </a>
-      </div>
+{% assign sdpose = site.data.home.common.publications.items | where: "title", "SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation" | first %}
+{% include home/pills.html links=sdpose.links %}
     </td>
   </tr>
 
