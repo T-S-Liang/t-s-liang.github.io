@@ -233,6 +233,27 @@ author_profile: false
     <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
       <span class="venue-badge venue-badge--preprint">Preprint 2026</span>
       <br>
+      <b>8. "Beyond Image-Text Pairs: Aligning Semantic Changes for Fine-Grained Visual Understanding"</b>,
+      <br>
+      Yujie Sun, Zeqing Wang, <u>Shuang Liang</u>, Zhenlin Zhao, Kunyu Zhang and Xiaowu Sun.
+      <div class="resource-links">
+        <a class="resource-pill" href="https://arxiv.org/pdf/2611.32817">
+          <span class="resource-pill__mark resource-pill__mark--pdf">PDF</span>
+          <span>PDF</span>
+        </a>
+        <a class="resource-pill" href="https://arxiv.org/abs/2611.32817">
+          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo"></span>
+          <span>arXiv</span>
+        </a>
+      </div>
+    </td>
+  </tr>
+
+
+  <tr>
+    <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
+      <span class="venue-badge venue-badge--preprint">Preprint 2026</span>
+      <br>
       <b>7. "Association profile conditioning in a set-temporal transformer for cross-session intracortical motor decoding"</b>,
       <br>
       Xinyuan Zhang†, Handong Mo†, Pengfei Wen†, <u>Shuang Liang</u>, Jichang Yang, Yan Zeng, Zhongrui Wang* and Han Wang*.
