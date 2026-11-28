@@ -1,5 +1,6 @@
 ---
 layout: archive
+mathjax: false
 permalink: /
 title: "Greetings! This is Shuang Liang | 梁爽"
 excerpt: "About me"

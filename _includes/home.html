@@ -67,7 +67,7 @@ where the page sets body_class: home-page.
 
   <div class="experience-item">
     <div class="experience-logo">
-      <img src='{{ item.logo }}' alt="{{ item.logo_alt }}">
+      <img loading="lazy" decoding="async" src='{{ item.logo }}' alt="{{ item.logo_alt }}">
     </div>
     <div class="experience-body">
       <b>{{ item.heading }}</b>
@@ -101,16 +101,16 @@ where the page sets body_class: home-page.
 {% if paper.media.kind == 'grid' %}
       <div style="display:flex;flex-wrap:wrap;gap:2px;width:100%;box-sizing:border-box;">
 {% for shot in paper.media.items %}
-        <a href="{{ shot.src }}"
+        <a href="{{ shot.href | default: shot.src }}"
            style="position:relative;width:calc(50% - 1px);padding-top:calc(50% - 1px);display:block;overflow:hidden;border-radius:4px;box-sizing:border-box;">
-          <img src="{{ shot.src }}" alt="{{ shot.alt }}"
+          <img src="{{ shot.src }}" alt="{{ shot.alt }}" width="{{ shot.width }}" height="{{ shot.height }}" loading="lazy" decoding="async"
                style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;">
         </a>
 {% endfor %}
       </div>
 {% else %}
       <a href="{{ paper.media.href }}">
-      <img src="{{ paper.media.src }}"{% if paper.media.alt %} alt="{{ paper.media.alt }}"{% endif %}{% if paper.media.width %} width="{{ paper.media.width }}" height="{{ paper.media.height }}"{% endif %}{% if paper.media.loading %} loading="{{ paper.media.loading }}" decoding="async"{% endif %} style="max-width:100%;height:auto;width:300px;">
+      <img src="{{ paper.media.src }}"{% if paper.media.alt %} alt="{{ paper.media.alt }}"{% endif %}{% if paper.media.width %} width="{{ paper.media.width }}" height="{{ paper.media.height }}"{% endif %} loading="lazy" decoding="async" style="max-width:100%;height:auto;width:300px;">
       </a>
 {% endif %}
     </td>
@@ -124,11 +124,11 @@ where the page sets body_class: home-page.
 {% for project in c.projects.items %}
   <div class="experience-item">
     <div class="project-logo">
-      <img src='{{ project.logo }}' alt="{{ project.logo_alt }}" decoding="async">
+      <img src='{{ project.logo }}' alt="{{ project.logo_alt }}" loading="lazy" decoding="async">
       <div class="project-stats">
 {% for stat in project.stats %}
         <a href="{{ stat.href }}">
-        <img alt="{{ stat.alt }}" src="{{ stat.src }}">
+        <img loading="lazy" decoding="async" alt="{{ stat.alt }}" src="{{ stat.src }}">
         </a>
 {% endfor %}
       </div>
@@ -147,7 +147,7 @@ where the page sets body_class: home-page.
   <tr>
 {% for card in c.github_stats %}
     <td align="center">
- <img src="{{ card }}" style="max-width:100%;height:auto;">
+ <img loading="lazy" decoding="async" src="{{ card }}" style="max-width:100%;height:auto;">
     </td>
 {% endfor %}
   </tr>

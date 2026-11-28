@@ -84,5 +84,20 @@
       });
   }
 
-  Array.prototype.forEach.call(nodes, refresh);
+  // These badges live below the fold. Do not compete with the first paint.
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          observer.unobserve(entry.target);
+          refresh(entry.target);
+        }
+      });
+    }, { rootMargin: "200px" });
+    Array.prototype.forEach.call(nodes, function (node) {
+      observer.observe(node);
+    });
+  } else {
+    Array.prototype.forEach.call(nodes, refresh);
+  }
 })();

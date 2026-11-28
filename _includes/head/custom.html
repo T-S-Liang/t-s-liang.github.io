@@ -9,8 +9,9 @@
 <meta name="msapplication-TileColor" content="#ffffff">
 <meta name="msapplication-config" content="{{ '/assets/images/browserconfig.xml' | relative_url }}?v=hku">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
+<link rel="stylesheet" href="{{ '/assets/css/academicons.css' | relative_url }}"/>
 
+{% unless page.mathjax == false %}
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
@@ -21,5 +22,7 @@
   });
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+
+{% endunless %}
 
 <!-- end custom head snippets -->

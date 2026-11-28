@@ -1,5 +1,6 @@
 ---
 layout: archive
+mathjax: false
 permalink: /zh/
 title: "梁爽 | Shuang Liang"
 excerpt: "个人主页"

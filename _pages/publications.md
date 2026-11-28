@@ -1,5 +1,6 @@
 ---
 layout: archive
+mathjax: false
 title: "Publications"
 permalink: /publications/
 author_profile: false
@@ -242,7 +243,7 @@ author_profile: false
           <span>PDF</span>
         </a>
         <a class="resource-pill" href="https://arxiv.org/abs/2611.32817">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo"></span>
           <span>arXiv</span>
         </a>
       </div>
@@ -263,11 +264,11 @@ author_profile: false
           <span>PDF</span>
         </a>
         <a class="resource-pill" href="https://github.com/HsinyuanZhang/APST">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/github" alt="GitHub logo"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/github.svg" alt="GitHub logo"></span>
           <span>Code</span>
         </a>
         <a class="resource-pill" href="https://arxiv.org/abs/2609.39080">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo"></span>
           <span>arXiv</span>
         </a>
       </div>
@@ -317,15 +318,15 @@ author_profile: false
           <span>Project Page</span>
         </a>
         <a class="resource-pill" href="https://github.com/T-S-Liang/CAFE">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/github" alt="GitHub logo"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/github.svg" alt="GitHub logo"></span>
           <span>Code</span>
         </a>
         <a class="resource-pill" href="https://huggingface.co/datasets/teemosliang/CAFE">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face logo"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/huggingface.svg" alt="Hugging Face logo"></span>
           <span>Dataset</span>
         </a>
         <a class="resource-pill" href="https://arxiv.org/abs/2605.09591">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo"></span>
           <span>arXiv</span>
         </a>
       </div>
@@ -341,7 +342,7 @@ author_profile: false
       Songqi Wang†, <u>Shuang Liang†</u>, Shaonan Wu†, Zhiqi Yang, Jichang Yang, Xinyuan Zhang, Yi Li, Yuhao Zhang*, Zhongrui Wang*, Aoyang Zhang* and Han Wang*.
       <div class="resource-links">
         <a class="resource-pill" href="https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=L236mPUAAAAJ&citation_for_view=L236mPUAAAAJ:9yKSN-GCB0IC" target="_blank">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/googlescholar" alt="Google Scholar logo"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/googlescholar.svg" alt="Google Scholar logo"></span>
           <span>Google Scholar</span>
         </a>
       </div>
@@ -364,7 +365,7 @@ author_profile: false
     <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
       <span class="venue-badge venue-badge--journal">Opt. Express 2025 <span class="venue-badge__note">JCR Q1, CAS Q2</span></span>
       <br>
-      <b>1. "Saturable Absorption of Few-layer $\mathrm{WS_{2}}$ and $\mathrm{WSe_{2}}$ at Exciton Resonance"</b>,
+      <b>1. "Saturable Absorption of Few-layer WS<sub>2</sub> and WSe<sub>2</sub> at Exciton Resonance"</b>,
       <br>
       <u>Shuang Liang</u>, Yuze Lu, Haimu Liu, Xiaohe Shang, Jiamin Ji, Rongguang Du, Yiling Yu and Shunping Zhang*.
       <div class="resource-links">
@@ -373,7 +374,7 @@ author_profile: false
           <span>PDF</span>
         </a>
         <a class="resource-pill" href="https://doi.org/10.1364/OE.539834">
-          <span class="resource-pill__mark"><img src="/images/optica-symbol.svg" alt="Optica icon"></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/images/optica-symbol.svg" alt="Optica icon"></span>
           <span>Optica</span>
         </a>
       </div>

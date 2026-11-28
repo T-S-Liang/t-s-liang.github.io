@@ -74,6 +74,10 @@
 <!-- end SEO -->
 
 
+
+
+
+
 <link href="https://t-s-liang.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="Shuang Liang Feed">
 
 
@@ -99,7 +103,7 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="https://t-s-liang.github.io/assets/css/main.css">
+<link rel="stylesheet" href="/assets/css/main.css?v=1795874298">
 
 <meta http-equiv="cleartype" content="on">
     
@@ -113,18 +117,9 @@
 <meta name="msapplication-TileColor" content="#ffffff">
 <meta name="msapplication-config" content="/assets/images/browserconfig.xml?v=hku">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="https://t-s-liang.github.io/assets/css/academicons.css"/>
+<link rel="stylesheet" href="/assets/css/academicons.css"/>
 
-<script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
-<script type="text/x-mathjax-config">
-  MathJax.Hub.Config({
-    tex2jax: {
-      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
-      processEscapes: true
-    }
-  });
-</script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+
 
 <!-- end custom head snippets -->
 
@@ -217,6 +212,10 @@
 
 .venue-badge--award {
   background: var(--badge-award);
+}
+
+.venue-badge--conference {
+  background: var(--badge-conference);
 }
 
 .venue-badge--workshop {
@@ -413,13 +412,90 @@
           <span>PDF</span>
         </a>
         <a class="resource-pill" href="https://arxiv.org/abs/2611.32817">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo" /></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo" /></span>
           <span>arXiv</span>
         </a>
       </div>
     </td>
   </tr>
 
+
+  <tr>
+    <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
+      <span class="venue-badge venue-badge--preprint">Preprint 2026</span>
+      <br />
+      <b>7. "Association profile conditioning in a set-temporal transformer for cross-session intracortical motor decoding"</b>,
+      <br />
+      Xinyuan Zhang†, Handong Mo†, Pengfei Wen†, <u>Shuang Liang</u>, Jichang Yang, Yan Zeng, Zhongrui Wang* and Han Wang*.
+      <div class="resource-links">
+        <a class="resource-pill" href="https://arxiv.org/pdf/2609.39080">
+          <span class="resource-pill__mark resource-pill__mark--pdf">PDF</span>
+          <span>PDF</span>
+        </a>
+        <a class="resource-pill" href="https://github.com/HsinyuanZhang/APST">
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/github.svg" alt="GitHub logo" /></span>
+          <span>Code</span>
+        </a>
+        <a class="resource-pill" href="https://arxiv.org/abs/2609.39080">
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo" /></span>
+          <span>arXiv</span>
+        </a>
+      </div>
+    </td>
+  </tr>
+
+  <tr>
+    <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
+      <span class="venue-badge venue-badge--preprint">Preprint 2026</span>
+      <br />
+      <b>6. "SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations"</b>,
+      <br />
+      <u>Shuang Liang</u>†, Lejun Liao†, Shiyuan Zhang†, Max C. Zhang, Xiaolong Luo, Han Wang, Stefano Anzellotti and Yuan Yuan*.
+
+
+      <div class="resource-links">
+
+
+        <a class="resource-pill" href="/files/SAGE.pdf">
+
+          <span class="resource-pill__mark resource-pill__mark--pdf">PDF</span>
+          <span>PDF</span>
+
+        </a>
+
+
+
+        <a class="resource-pill" href="https://tsliang.top/SAGE/">
+
+          <span class="resource-pill__mark"><i class="fa fa-window-maximize" aria-hidden="true"></i></span>
+          <span>Project Page</span>
+
+        </a>
+
+
+
+        <a class="resource-pill" href="https://github.com/T-S-Liang/SAGE">
+
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/github.svg" alt="GitHub logo" /></span>
+          <span>Code</span>
+
+        </a>
+
+
+
+        <a class="resource-pill" href="https://arxiv.org/pdf/2609.39635">
+
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo" /></span>
+          <span>arXiv</span>
+
+        </a>
+
+
+      </div>
+
+
+    </td>
+  </tr>
 
   <tr>
     <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
@@ -433,7 +509,7 @@
 
   <tr>
     <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
-      <span class="venue-badge">NeurIPS 2026 E&amp;D</span>
+      <span class="venue-badge venue-badge--conference">NeurIPS 2026 E&amp;D</span>
       <br />
       <b>4. "From Pixels to Concepts: Do Segmentation Models Understand What They Segment?"</b>,
       <br />
@@ -443,20 +519,24 @@
           <span class="resource-pill__mark resource-pill__mark--pdf">PDF</span>
           <span>PDF</span>
         </a>
+        <a class="resource-pill" href="/files/CAFE_NeurIPS_Poster.png">
+          <span class="resource-pill__mark"><i class="fa fa-image" aria-hidden="true"></i></span>
+          <span>Poster</span>
+        </a>
         <a class="resource-pill" href="https://tsliang.top/CAFE/">
           <span class="resource-pill__mark"><i class="fa fa-window-maximize" aria-hidden="true"></i></span>
           <span>Project Page</span>
         </a>
         <a class="resource-pill" href="https://github.com/T-S-Liang/CAFE">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/github" alt="GitHub logo" /></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/github.svg" alt="GitHub logo" /></span>
           <span>Code</span>
         </a>
         <a class="resource-pill" href="https://huggingface.co/datasets/teemosliang/CAFE">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face logo" /></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/huggingface.svg" alt="Hugging Face logo" /></span>
           <span>Dataset</span>
         </a>
         <a class="resource-pill" href="https://arxiv.org/abs/2605.09591">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo" /></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo" /></span>
           <span>arXiv</span>
         </a>
       </div>
@@ -472,7 +552,7 @@
       Songqi Wang†, <u>Shuang Liang†</u>, Shaonan Wu†, Zhiqi Yang, Jichang Yang, Xinyuan Zhang, Yi Li, Yuhao Zhang*, Zhongrui Wang*, Aoyang Zhang* and Han Wang*.
       <div class="resource-links">
         <a class="resource-pill" href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=L236mPUAAAAJ&amp;citation_for_view=L236mPUAAAAJ:9yKSN-GCB0IC" target="_blank">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/googlescholar" alt="Google Scholar logo" /></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/googlescholar.svg" alt="Google Scholar logo" /></span>
           <span>Google Scholar</span>
         </a>
       </div>
@@ -481,49 +561,99 @@
 
   <tr>
     <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
-      <span class="venue-badge venue-badge--preprint">Preprint 2025</span><span class="venue-badge venue-badge--workshop">ECCV Workshop 2026</span>
+      <span class="venue-badge venue-badge--conference">WACV 2027</span><span class="venue-badge venue-badge--workshop">ECCV Workshop 2026</span>
       <br />
       <b>2. "SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation"</b>,
       <br />
       <u>Shuang Liang</u>†, Jing He†, Lejun Liao, Chuanmeizhi Wang, Guo Zhang, Yingcong Chen and Yuan Yuan*.
+
+
       <div class="resource-links">
+
+
         <a class="resource-pill" href="/files/SDPose.pdf">
+
           <span class="resource-pill__mark resource-pill__mark--pdf">PDF</span>
           <span>PDF</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://github.com/T-S-Liang/SDPose-OOD">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/github" alt="GitHub logo" /></span>
+
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/github.svg" alt="GitHub logo" /></span>
           <span>Code</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://arxiv.org/abs/2509.24980">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/arxiv" alt="arXiv logo" /></span>
+
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/arxiv.svg" alt="arXiv logo" /></span>
           <span>arXiv</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://t-s-liang.github.io/SDPose">
+
           <span class="resource-pill__mark"><i class="fa fa-window-maximize" aria-hidden="true"></i></span>
           <span>Project Page</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://huggingface.co/spaces/teemosliang/SDPose">
-          <span class="resource-pill__mark"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face logo" /></span>
+
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/assets/icons/huggingface.svg" alt="Hugging Face logo" /></span>
           <span>Demo</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://docs.comfy.org/tutorials/utility/pose-detection-sdpose">
-          <span class="resource-pill__mark"><img src="/images/comfy-symbol.svg" alt="ComfyUI icon" /></span>
+
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/images/comfy-symbol.svg" alt="ComfyUI icon" /></span>
           <span>ComfyUI</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://human-motion-world-model.github.io/">
+
           <span class="resource-pill__mark"><i class="fa fa-users" aria-hidden="true"></i></span>
           <span>ECCV 2026 HuMoWM Workshop</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose" target="_blank" rel="noopener" title="Comfy-Org/SDPose · downloads last month on Hugging Face">
+
           <span class="resource-pill__mark resource-pill__mark--downloads" data-hf-downloads="Comfy-Org/SDPose">209k</span>
           <span>HF downloads / mo</span>
+
         </a>
+
+
+
         <a class="resource-pill" href="https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose" target="_blank" rel="noopener" title="SDPose family · aggregated downloads all time via Model Pulse">
+
           <span class="resource-pill__mark resource-pill__mark--downloads" data-model-pulse="Comfy-Org/SDPose" data-model-pulse-field="fam_all">648k</span>
           <span>Aggregated downloads</span>
+
         </a>
+
+
       </div>
+
+
     </td>
   </tr>
 
@@ -531,7 +661,7 @@
     <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
       <span class="venue-badge venue-badge--journal">Opt. Express 2025 <span class="venue-badge__note">JCR Q1, CAS Q2</span></span>
       <br />
-      <b>1. "Saturable Absorption of Few-layer $\mathrm{WS_{2}}$ and $\mathrm{WSe_{2}}$ at Exciton Resonance"</b>,
+      <b>1. "Saturable Absorption of Few-layer WS<sub>2</sub> and WSe<sub>2</sub> at Exciton Resonance"</b>,
       <br />
       <u>Shuang Liang</u>, Yuze Lu, Haimu Liu, Xiaohe Shang, Jiamin Ji, Rongguang Du, Yiling Yu and Shunping Zhang*.
       <div class="resource-links">
@@ -540,7 +670,7 @@
           <span>PDF</span>
         </a>
         <a class="resource-pill" href="https://doi.org/10.1364/OE.539834">
-          <span class="resource-pill__mark"><img src="/images/optica-symbol.svg" alt="Optica icon" /></span>
+          <span class="resource-pill__mark"><img loading="lazy" decoding="async" width="18" height="18" src="/images/optica-symbol.svg" alt="Optica icon" /></span>
           <span>Optica</span>
         </a>
       </div>
@@ -567,8 +697,8 @@
       </footer>
     </div>
 
-    <script src="https://t-s-liang.github.io/assets/js/main.min.js"></script>
-<script src="https://t-s-liang.github.io/assets/js/hf-downloads.js" defer></script>
+    <script src="/assets/js/main.min.js"></script>
+<script src="/assets/js/hf-downloads.js" defer></script>
 
 <script>
   (function () {
@@ -597,19 +727,6 @@
       label();
     });
   })();
-</script>
-
-
-
-
-  <script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', '', 'auto');
-  ga('send', 'pageview');
 </script>
 
 

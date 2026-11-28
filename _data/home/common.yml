@@ -7,6 +7,7 @@
 #   window           -> Font Awesome window glyph (project pages)
 #   fa-users, ...    -> any other Font Awesome glyph, by its icon name
 #   /images/foo.svg  -> a local icon file
+#   /assets/icons/   -> locally hosted Simple Icons for common services
 #   anything else    -> a Simple Icons slug, fetched from cdn.simpleicons.org
 
 publications:
@@ -19,8 +20,8 @@ publications:
       links:
         - { label: "PDF", url: "/files/SAGE.pdf", icon: pdf }
         - { label: "Project Page", url: "https://tsliang.top/SAGE/", icon: window }
-        - { label: "Code", url: "https://github.com/T-S-Liang/SAGE", icon: github, icon_alt: "GitHub logo" }
-        - { label: "arXiv", url: "https://arxiv.org/pdf/2609.39635", icon: arxiv, icon_alt: "arXiv logo" }
+        - { label: "Code", url: "https://github.com/T-S-Liang/SAGE", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "arXiv", url: "https://arxiv.org/pdf/2609.39635", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
       media:
         kind: image
         href: "/images/SAGE-overview.png"
@@ -39,13 +40,15 @@ publications:
         - { label: "PDF", url: "/files/CAFE.pdf", icon: pdf }
         - { label: "Poster", url: "/files/CAFE_NeurIPS_Poster.png", icon: fa-image }
         - { label: "Project Page", url: "https://tsliang.top/CAFE/", icon: window }
-        - { label: "Code", url: "https://github.com/T-S-Liang/CAFE", icon: github, icon_alt: "GitHub logo" }
-        - { label: "Dataset", url: "https://huggingface.co/datasets/teemosliang/CAFE", icon: huggingface, icon_alt: "Hugging Face logo" }
-        - { label: "arXiv", url: "https://arxiv.org/abs/2605.09591", icon: arxiv, icon_alt: "arXiv logo" }
+        - { label: "Code", url: "https://github.com/T-S-Liang/CAFE", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "Dataset", url: "https://huggingface.co/datasets/teemosliang/CAFE", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2605.09591", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
       media:
         kind: image
         href: "https://tsliang.top/CAFE/"
-        src: "https://tsliang.top/CAFE/static/images/more_cases.jpg"
+        src: "/images/CAFE-cases-600.webp"
+        width: 600
+        height: 556
         alt: "Diverse CAFE test cases across SM, CC, and OC"
 
     - badges:
@@ -55,13 +58,15 @@ publications:
       links:
         - label: "Google Scholar"
           url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=L236mPUAAAAJ&citation_for_view=L236mPUAAAAJ:9yKSN-GCB0IC"
-          icon: googlescholar
+          icon: "/assets/icons/googlescholar.svg"
           icon_alt: "Google Scholar logo"
           blank: true
       media:
         kind: image
         href: "/images/IEDM_SCIM.jpg"
-        src: "/images/IEDM_SCIM.jpg"
+        src: "/images/IEDM_SCIM.webp"
+        width: 600
+        height: 513
 
     - badges:
         - text: "WACV 2027"
@@ -72,10 +77,10 @@ publications:
       authors: '<u>Shuang Liang</u>†, Jing He†, Lejun Liao, Chuanmeizhi Wang, Guo Zhang, Yingcong Chen and Yuan Yuan*.'
       links:
         - { label: "PDF", url: "/files/SDPose.pdf", icon: pdf }
-        - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: github, icon_alt: "GitHub logo" }
-        - { label: "arXiv", url: "https://arxiv.org/abs/2509.24980", icon: arxiv, icon_alt: "arXiv logo" }
+        - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2509.24980", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
         - { label: "Project Page", url: "https://t-s-liang.github.io/SDPose", icon: window }
-        - { label: "Demo", url: "https://huggingface.co/spaces/teemosliang/SDPose", icon: huggingface, icon_alt: "Hugging Face logo" }
+        - { label: "Demo", url: "https://huggingface.co/spaces/teemosliang/SDPose", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
         - { label: "ComfyUI", url: "https://docs.comfy.org/tutorials/utility/pose-detection-sdpose", icon: "/images/comfy-symbol.svg", icon_alt: "ComfyUI icon" }
         - { label: "ECCV 2026 HuMoWM Workshop", url: "https://human-motion-world-model.github.io/", icon: fa-users }
         - {
@@ -100,16 +105,16 @@ publications:
       media:
         kind: grid
         items:
-          - { src: "/images/SDPose_1.gif", alt: "SDPose gif 1" }
-          - { src: "/images/SDPose_2.gif", alt: "SDPose gif 2" }
-          - { src: "/images/SDPose_3.gif", alt: "SDPose gif 3" }
-          - { src: "/images/SDPose_4.gif", alt: "SDPose gif 4" }
+          - { src: "/images/SDPose_1.webp", href: "/images/SDPose_1.gif", width: 320, height: 427, alt: "SDPose animation 1" }
+          - { src: "/images/SDPose_2.webp", href: "/images/SDPose_2.gif", width: 320, height: 427, alt: "SDPose animation 2" }
+          - { src: "/images/SDPose_3.webp", href: "/images/SDPose_3.gif", width: 320, height: 427, alt: "SDPose animation 3" }
+          - { src: "/images/SDPose_4.webp", href: "/images/SDPose_4.gif", width: 320, height: 427, alt: "SDPose animation 4" }
 
     - badges:
         - text: "Opt. Express 2025"
           note: "JCR Q1, CAS Q2"
           kind: journal
-      title: 'Saturable Absorption of Few-layer $\mathrm{WS_{2}}$ and $\mathrm{WSe_{2}}$ at Exciton Resonance'
+      title: 'Saturable Absorption of Few-layer WS<sub>2</sub> and WSe<sub>2</sub> at Exciton Resonance'
       authors: '<u>Shuang Liang</u>, Yuze Lu, Haimu Liu, Xiaohe Shang, Jiamin Ji, Rongguang Du, Yiling Yu and Shunping Zhang*.'
       links:
         - { label: "PDF", url: "/files/OE25.pdf", icon: pdf }
@@ -117,7 +122,9 @@ publications:
       media:
         kind: image
         href: "/images/SA.png"
-        src: "/images/SA.png"
+        src: "/images/SA.webp"
+        width: 600
+        height: 426
 
 projects:
   github_url: "https://github.com/t-s-liang"
@@ -137,11 +144,11 @@ projects:
           src: "https://img.shields.io/github/stars/judian17/ComfyUI-SDPose-OOD?style=social&label=ComfyUI%20Node"
           alt: "Stars of the ComfyUI-SDPose-OOD community node"
       links:
-        - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: github, icon_alt: "GitHub logo" }
+        - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
         - { label: "PDF", url: "/files/SDPose.pdf", icon: pdf }
-        - { label: "arXiv", url: "https://arxiv.org/abs/2509.24980", icon: arxiv, icon_alt: "arXiv logo" }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2509.24980", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
         - { label: "Project Page", url: "https://t-s-liang.github.io/SDPose", icon: window }
-        - { label: "Demo", url: "https://huggingface.co/spaces/teemosliang/SDPose", icon: huggingface, icon_alt: "Hugging Face logo" }
+        - { label: "Demo", url: "https://huggingface.co/spaces/teemosliang/SDPose", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
         - { label: "ComfyUI", url: "https://docs.comfy.org/tutorials/utility/pose-detection-sdpose", icon: "/images/comfy-symbol.svg", icon_alt: "ComfyUI icon" }
 
     - logo: "/images/CAFE-logo-300.webp"
@@ -158,9 +165,9 @@ projects:
       links:
         - { label: "PDF", url: "/files/CAFE.pdf", icon: pdf }
         - { label: "Project Page", url: "https://tsliang.top/CAFE/", icon: window }
-        - { label: "Code", url: "https://github.com/T-S-Liang/CAFE", icon: github, icon_alt: "GitHub logo" }
-        - { label: "Dataset", url: "https://huggingface.co/datasets/teemosliang/CAFE", icon: huggingface, icon_alt: "Hugging Face logo" }
-        - { label: "arXiv", url: "https://arxiv.org/abs/2605.09591", icon: arxiv, icon_alt: "arXiv logo" }
+        - { label: "Code", url: "https://github.com/T-S-Liang/CAFE", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "Dataset", url: "https://huggingface.co/datasets/teemosliang/CAFE", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2605.09591", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
 
 github_stats:
   - "https://raw.githubusercontent.com/T-S-Liang/github-stats/master/generated/overview.svg"
