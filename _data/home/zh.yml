@@ -30,13 +30,13 @@ hero:
   paragraphs:
     - '你好！我是<a href="https://www.hku.hk/">香港大学（HKU）</a>在读博士生，师从汪涵老师。在此之前，我本科毕业于<a href="https://www.whu.edu.cn/">武汉大学（WHU）</a>物理学专业。目前主要研究<strong>表征学习</strong>、<strong>生成模型</strong>和<strong>具身智能</strong>。'
   contact:
-    email_label: "欢迎随时交流或探讨合作，发邮件找我就好："
+    email_label: "欢迎交流或合作，可以发邮件联系我："
     emails:
       - tsliang2001@gmail.com
       - sliang57@connect.hku.hk
       - liangshuang@whu.edu.cn
     email_separator: " 或 "
-    wechat: '也可以关注我的微信公众号 <strong>@Teemo.log</strong>，偶尔会发些日常随笔和想法。'
+    wechat: '我的微信公众号 <strong>@Teemo.log</strong>，会写一些日常随笔，内容是中文。'
 
 news:
   title: "最新动态"
@@ -48,35 +48,35 @@ news:
   items:
     - date: "[10/2026]"
       tag: "📃 新工作："
-      body: '新工作 <a href="https://arxiv.org/pdf/2609.39635">SAGE</a> 挂上 arXiv 啦，主要做目标数据显著因子的发现与条件生成，欢迎看看！'
+      body: '新工作 <a href="https://arxiv.org/pdf/2609.39635">SAGE</a> 已经放到 arXiv 上，做的是目标数据中显著因子的发现和条件生成。'
     - date: "[10/2026]"
       tag: "🎉 SDPose 入选 WACV 2027："
       body: '论文 <a href="https://arxiv.org/abs/2509.24980">SDPose</a> 被 <a href="https://openreview.net/forum?id=FNKLxVJfYu">WACV 2027</a> 接收。'
     - date: "[09/2026]"
       tag: "🎉 CAFE 入选 NeurIPS 2026 E&D："
-      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://openreview.net/forum?id=XP1FvR8d8X">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢<a href="https://zeqing-wang.github.io">泽卿</a>和昱贤一路的并肩合作！'
+      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://openreview.net/forum?id=XP1FvR8d8X">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢<a href="https://zeqing-wang.github.io">泽卿</a>和昱贤。'
     - date: "[08/2026]"
       tag: "🎉 SDPose 亮相 ECCV 2026 Workshop："
-      body: '我们会在 ECCV 2026 的 <a href="https://human-motion-world-model.github.io/">HuMoWM</a> workshop 上展示 SDPose（瑞典马尔默，non-archival），在现场的话欢迎来聊！'
+      body: 'SDPose 会在 ECCV 2026 的 <a href="https://human-motion-world-model.github.io/">HuMoWM</a> workshop 上展示（瑞典马尔默，non-archival）。'
   earlier:
     - date: "[05/2026]"
       tag: "📃 新工作："
       body: '新论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 已挂上 arXiv。'
     - date: "[04/2026]"
       tag: "🚀 SDPose 被 Comfy Org 官方收录："
-      body: 'SDPose 已被 ComfyUI 原生支持！可以看<a href="https://docs.comfy.org/tutorials/utility/pose-detection-sdpose">官方教程</a>、Comfy-Org 的 <a href="https://huggingface.co/Comfy-Org/SDPose">HF 模型</a>，也可以直接体验 <a href="https://comfy.org/workflows/utility_sdpose_ood_image_to_pose-5489b3cf2ac1/">OOD Image-to-Pose 工作流</a>。'
+      body: 'SDPose 已被 ComfyUI 原生支持，见<a href="https://docs.comfy.org/tutorials/utility/pose-detection-sdpose">官方教程</a>、Comfy-Org 的 <a href="https://huggingface.co/Comfy-Org/SDPose">HF 模型</a>，以及 <a href="https://comfy.org/workflows/utility_sdpose_ood_image_to_pose-5489b3cf2ac1/">OOD Image-to-Pose 工作流</a>。'
     - date: "[10/2025]"
       tag: "🚀 SDPose 开源："
-      body: '代码和权重均已开源：<a href="https://github.com/T-S-Liang/SDPose-OOD">GitHub 仓库</a> | <a href="https://huggingface.co/teemosliang/SDPose-Body">HF 模型（Body）</a> | <a href="https://huggingface.co/teemosliang/SDPose-Wholebody">HF 模型（WholeBody）</a>。'
+      body: '代码和权重已开源：<a href="https://github.com/T-S-Liang/SDPose-OOD">GitHub 仓库</a> | <a href="https://huggingface.co/teemosliang/SDPose-Body">HF 模型（Body）</a> | <a href="https://huggingface.co/teemosliang/SDPose-Wholebody">HF 模型（WholeBody）</a>。'
     - date: "[09/2025]"
       tag: "🍻 IEDM '25："
-      body: "一篇论文被 IEDM 2025 接收。感谢汪老师、张老师和王老师的指导，也感谢<a href=\"https://wangsongq.github.io\">松琦</a>师兄和<a href=\"https://yangjc97.github.io\">佶昌</a>师兄的合作。"
+      body: "一篇论文被 IEDM 2025 接收。感谢汪老师、张老师和王老师的指导，以及<a href=\"https://wangsongq.github.io\">松琦</a>师兄和<a href=\"https://yangjc97.github.io\">佶昌</a>师兄的合作。"
     - date: "[09/2025]"
       tag: "📃 新论文："
-      body: "新工作 <strong>SDPose</strong> 发布了，尝试利用扩散先验做跨域、更鲁棒的姿态估计。很开心能分享出来，感谢果哥、陈老师和袁老师的指导，也感谢<a href=\"https://jingheya.github.io\">何晶</a>学姐的合作与支持。"
+      body: "新工作 <strong>SDPose</strong> 发布了，用扩散先验做跨域、更鲁棒的姿态估计。感谢果哥、陈老师和袁老师的指导，以及<a href=\"https://jingheya.github.io\">何晶</a>学姐的合作。"
     - date: "[01/2025]"
       tag: "🍻 Optics Express '25："
-      body: "本科阶段的一篇工作被 Optics Express 接收。感谢张老师的指导，也感谢雨泽和海牧的合作与支持。"
+      body: "本科阶段的一篇工作被 Optics Express 接收。感谢张老师的指导，以及雨泽和海牧的合作。"
 
 
 education:
@@ -87,7 +87,7 @@ education:
       heading: '<a href="https://www.hku.hk/">香港大学</a>'
       date: "2024 年 10 月 至今"
       lines:
-        - "电机电子工程博士研究生"
+        - "电子与计算机工程博士研究生"
         - "研究方向：计算机视觉、表征学习、生成模型"
     - logo: "/images/WHU.png"
       logo_alt: "武汉大学校徽"
@@ -151,8 +151,8 @@ facts:
   title: "关于我的一些小事"
   items:
     - "我叫梁爽，「爽」取自出生那会儿秋高气爽的天气。名字听起来偏女生，没见面之前经常被人当成女孩子。平时大家一般叫我 Tim。"
-    - "小时候在黄河边长大，本科四年待在长江边，现在在珠江边读博，刚好一路从北到南。"
-    - "空闲时间基本都在听歌。乡村、日摇、华语民谣这类偏吉他的听得最多，流行、嘻哈、电子也听。很喜欢 Taylor Swift、Adele、Billie Eilish 和 Beyoncé，欢迎聊音乐！"
+    - "小时候在黄河边长大，本科在长江边，现在在珠江边读博，一路从北到南。"
+    - "空闲时间基本都在听歌，偏吉他的乡村、日摇和华语民谣听得最多，流行、嘻哈和电子也听。喜欢 Taylor Swift、Adele、Billie Eilish 和 Beyoncé。"
     - "我也是个动漫迷，尤其喜欢《BanG Dream!》《孤独摇滚！》《吹响吧！上低音号》这类音乐番。"
     - "本科在武大时很喜欢中文辩论，做过物理学院辩论队（2020 级）队长，也牵头办过武大校内很有影响力的「寻理杯」辩论赛。"
-    - "从最底层的凝聚态物理，到电子方向的存算一体芯片，再到现在的计算机视觉和深度学习，这三层技术栈我都实打实做过研究。回过头看是很奇妙的一段经历，也很珍惜每个阶段遇到的老师、mentor 和合作者，感谢大家一路的帮助和陪伴。"
+    - "从凝聚态物理，到电子方向的存算一体芯片，再到现在的计算机视觉和深度学习，这三个方向我都做过研究。很感谢每个阶段遇到的老师、mentor 和合作者，帮助了我很多。"
