@@ -55,7 +55,7 @@ news:
       body: "One paper accepted by IEDM 2025. Thank Professor Han Wang, Professor Aoyang Zhang, and Professor Zhongrui Wang for their invaluable guidance, and thank <a href=\"https://wangsongq.github.io\">Songqi</a> and <a href=\"https://yangjc97.github.io\">Jichang</a> for the smooth collaboration."
     - date: "[09/2025]"
       tag: "📃 New paper release:"
-      body: "Check out our new work <strong>SDPose</strong> on exploiting the diffusion priors for OOD and robust pose estimation. I'm sooooo excited to share this work. Thank Dr. Guo Zhang, Professor Yingcong Chen, and Professor Yuan Yuan for their invaluable guidance, and thank <a href=\"https://jingheya.github.io\">Jing He</a> for the great collaboration."
+      body: "Check out our new work <strong>SDPose</strong> on exploiting the diffusion priors for OOD and robust pose estimation. I'm sooooo excited to share this work. Thank Dr. <a href=\"https://scholar.google.com/citations?user=jfWZH3cAAAAJ&hl=en\">Guo Zhang</a>, Professor Yingcong Chen, and Professor Yuan Yuan for their invaluable guidance, and thank <a href=\"https://jingheya.github.io\">Jing He</a> for the great collaboration."
     - date: "[01/2025]"
       tag: "🍻 Optica Optics Express '25:"
       body: "One paper for my undergraduate research was accepted by Optics Express. Thank Professor Zhang for his invaluable guidance, and thank Yuze and Haimu for their collaboration and support."
@@ -99,7 +99,7 @@ industry:
       lines:
         - "Student Research Intern"
         - "Topic: Pose Estimation on Animated Characters"
-        - 'Mentor: Dr. <a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a>'
+        - 'Mentor: Dr. <a href="https://scholar.google.com/citations?user=jfWZH3cAAAAJ&hl=en">Guo Zhang</a>'
         - 'Advisors: Prof. <a href="https://yyuanad.github.io">Yuan Yuan</a> and Prof. <a href="https://www.yingcong.me">Yingcong Chen</a>'
 
 publications:

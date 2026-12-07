@@ -73,7 +73,7 @@ news:
       body: "一篇论文被 IEDM 2025 接收。感谢汪老师、张老师和王老师的指导，以及<a href=\"https://wangsongq.github.io\">松琦</a>师兄和<a href=\"https://yangjc97.github.io\">佶昌</a>师兄的合作。"
     - date: "[09/2025]"
       tag: "📃 新论文："
-      body: "新工作 <strong>SDPose</strong> 发布了，用扩散先验做跨域、更鲁棒的姿态估计。感谢果哥、陈老师和袁老师的指导，以及<a href=\"https://jingheya.github.io\">何晶</a>学姐的合作。"
+      body: "新工作 <strong>SDPose</strong> 发布了，用扩散先验做跨域、更鲁棒的姿态估计。感谢<a href=\"https://scholar.google.com/citations?user=jfWZH3cAAAAJ&hl=en\">果哥</a>、陈老师和袁老师的指导，以及<a href=\"https://jingheya.github.io\">何晶</a>学姐的合作。"
     - date: "[01/2025]"
       tag: "🍻 Optics Express '25："
       body: "本科阶段的一篇工作被 Optics Express 接收。感谢张老师的指导，以及雨泽和海牧的合作。"
@@ -117,7 +117,7 @@ industry:
       lines:
         - "研究实习生"
         - "方向：动画角色姿态估计"
-        - 'Mentor：<a href="https://guozhang.mit.edu/guos-personal-home">张果</a>博士'
+        - 'Mentor：<a href="https://scholar.google.com/citations?user=jfWZH3cAAAAJ&hl=en">张果</a>博士'
         - '指导：<a href="https://yyuanad.github.io">袁园</a>老师、<a href="https://www.yingcong.me">陈颖聪</a>老师'
 
 publications:
