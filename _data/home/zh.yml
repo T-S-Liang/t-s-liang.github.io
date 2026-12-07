@@ -25,8 +25,8 @@ hero:
   badges_label: "学位"
   tagline: '我的研究方向是<strong>表征学习</strong>、<strong>生成模型</strong>与<strong>具身智能</strong>。'
   paragraphs:
-    - '🧑‍🎓 我是<a href="https://www.eee.hku.hk/">香港大学电机电子工程系</a>博士生，导师为 Han Wang 教授。'
-    - '🔬 来港大之前，我在<a href="https://physics.whu.edu.cn">武汉大学物理科学与技术学院</a>取得物理学学士学位。本科期间我在 <a href="https://genra.ai">Genra.ai</a> 度过了一段很愉快的时光，由 <a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a> 博士带教，并得到 <a href="https://www.yingcong.me">Yingcong Chen</a> 教授和 <a href="https://yyuanad.github.io">Yuan Yuan</a> 教授的指导，此后我们一直保持着紧密的科研合作。我也曾在 <a href="http://yuan.whu.edu.cn">Shengjun Yuan</a> 教授和 <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a> 教授的指导下，接触过凝聚态物理与 AI for Science 方向的一些有意思的课题。'
+    - '🧑‍🎓 我是香港大学博士生，导师为 Han Wang 教授。'
+    - '🔬 来港大之前，我在武汉大学取得物理学学士学位。'
   contact:
     email_label: "邮箱："
     emails:
@@ -80,21 +80,6 @@ news:
     - date: "[01/2025]"
       tag: "🍻 Optics Express '25："
       body: "本科阶段的一篇工作被 Optics Express 接收。感谢张老师的悉心指导，也感谢雨泽和海牧的合作与支持。"
-    - date: "[10/2024]"
-      tag: "✈️ 入学香港大学："
-      body: "新的旅程开始了，我在香港大学电机电子工程系开始了研究型研究生阶段的学习。"
-    - date: "[06/2024]"
-      tag: "🎓 武汉大学毕业："
-      body: '获得武汉大学物理学理学学士学位。感谢本科期间 <a href="http://yuan.whu.edu.cn">Shengjun Yuan</a> 教授在计算物理与 AI4Sci 上的启蒙，以及 <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a> 教授在实验光电子方向上的指导。'
-    - date: "[02/2024]"
-      tag: "🧑‍💻 实习@Rama Alpaca："
-      body: '春季学期开始在北京羊驼科技做 MLE 研究实习，由 MIT 的 <a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a> 博士带教，并与香港科技大学的 <a href="https://www.yingcong.me">Yingcong Chen</a> 教授、波士顿学院的 <a href="https://yyuanad.github.io">Yuan Yuan</a> 教授合作。'
-    - date: "[02/2023]"
-      tag: "🧑‍💻 科研@武汉大学 CPCS："
-      body: '这学期加入武汉大学 <a href="http://yuan.whu.edu.cn">Shengjun Yuan</a> 教授课题组担任研究助理。'
-    - date: "[02/2022]"
-      tag: "🔬 科研@武汉大学："
-      body: '加入武汉大学 <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a> 教授的<a href="https://np.whu.edu.cn">课题组</a>，开始本科阶段的科研训练。'
 
 
 education:
@@ -102,18 +87,19 @@ education:
   items:
     - logo: "/images/hkulogo.png"
       logo_alt: "香港大学校徽"
-      heading: '香港大学<a href="https://www.eee.hku.hk">电机电子工程系</a>'
+      heading: '<a href="https://www.hku.hk/">香港大学</a>'
       lines:
         - "电机电子工程博士研究生"
         - "研究方向：计算机视觉、表征学习、生成模型"
         - "2024 年 10 月 至今"
     - logo: "/images/WHU.png"
       logo_alt: "武汉大学校徽"
-      heading: '武汉大学<a href="http://physics.whu.edu.cn/">物理科学与技术学院</a>'
+      heading: '<a href="https://www.whu.edu.cn/">武汉大学</a>'
       lines:
         - "物理学理学学士"
         - "研究方向：凝聚态物理实验、面向计算物理的人工智能"
         - "毕业论文：基于深度学习构建紧束缚模型"
+        - '指导老师：<a href="http://yuan.whu.edu.cn">Shengjun Yuan</a> 教授与 <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a> 教授'
         - "2020 年 9 月 - 2024 年 6 月"
 
 industry:

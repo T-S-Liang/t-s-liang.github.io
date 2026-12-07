@@ -8,8 +8,8 @@ hero:
   badges_label: "Degrees"
   tagline: 'My research focuses on <strong>representation learning</strong>, <strong>generative models</strong>, and <strong>embodied AI</strong>.'
   paragraphs:
-    - '🧑‍🎓 I’m a PhD student in the <a href="https://www.eee.hku.hk/">Department of Electrical and Computer Engineering at The University of Hong Kong</a>, supervised by Prof. Han Wang.'
-    - '🔬 Before joining HKU, I obtained my undergraduate degree in Physics from <a href="https://physics.whu.edu.cn">School of Physics and Technology, Wuhan University</a>. During my undergraduate years, I spent a wonderful time at <a href="https://genra.ai">Genra.ai</a>, under the supervision of Dr. <a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a> and the guidance of Prof. <a href="https://www.yingcong.me">Yingcong Chen</a> and Prof. <a href="https://yyuanad.github.io">Yuan Yuan</a>; we have maintained a strong and frequent research collaboration ever since. I also worked on interesting topics in condensed matter physics and AI for science under the guidance of Prof. <a href="http://yuan.whu.edu.cn">Shengjun Yuan</a> and Prof. <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a>.'
+    - '🧑‍🎓 I’m a PhD student at HKU, supervised by Prof. Han Wang.'
+    - '🔬 Before HKU, I obtained my undergraduate degree in Physics from WHU.'
   contact:
     email_label: "Email:"
     emails:
@@ -63,21 +63,6 @@ news:
     - date: "[01/2025]"
       tag: "🍻 Optica Optics Express '25:"
       body: "One paper for my undergraduate research was accepted by Optics Express. Thank Professor Zhang for his invaluable guidance, and thank Yuze and Haimu for their collaboration and support."
-    - date: "[10/2024]"
-      tag: "✈️ Enrollment@HKU:"
-      body: "New journey started. I began my postgraduate research study at the Department of Electrical and Electronic Engineering at the University of Hong Kong."
-    - date: "[06/2024]"
-      tag: "🎓 Graduation@WHU:"
-      body: 'Received my Bachelor of Science degree in Physics from Wuhan University. I am grateful to have received guidance and enlightenment in computational physics and AI4Sci from Prof. <a href="http://yuan.whu.edu.cn">Shengjun Yuan</a>, and guidance in experimental optoelectronics from Prof. <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a> during my undergraduate studies.'
-    - date: "[02/2024]"
-      tag: "🧑‍💻 Internship@Rama Alpaca:"
-      body: 'I started as an MLE research intern at Beijing Rama Alpaca Co. Ltd. in the spring semester under the supervision of Dr. <a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a> from MIT, collaborating with Prof. <a href="https://www.yingcong.me">Yingcong Chen</a> at HKUST and Prof. <a href="https://yyuanad.github.io">Yuan Yuan</a> at Boston College.'
-    - date: "[02/2023]"
-      tag: "🧑‍💻 Research@CPCS-WHU:"
-      body: 'I''ve joined Prof. <a href="http://yuan.whu.edu.cn">Shengjun Yuan</a>''s group at Wuhan University as a research assistant this semester.'
-    - date: "[02/2022]"
-      tag: "🔬 Research@Xu Lab-WHU:"
-      body: 'I''ve joined Prof. <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a>''s <a href="https://np.whu.edu.cn">lab</a> at Wuhan University for undergraduate research.'
 
 
 education:
@@ -85,18 +70,19 @@ education:
   items:
     - logo: "/images/hkulogo.png"
       logo_alt: "HKU logo"
-      heading: '<a href="https://www.eee.hku.hk">Department of Electrical and Computer Engineering</a>, The University of Hong Kong'
+      heading: '<a href="https://www.hku.hk/">The University of Hong Kong</a>'
       lines:
         - "Ph.D. Student in Electrical and Computer Engineering"
         - "Research: Computer Vision, Representation Learning, Generative Models"
         - "Oct. 2024 - Present"
     - logo: "/images/WHU.png"
       logo_alt: "Wuhan University logo"
-      heading: '<a href="http://physics.whu.edu.cn/">School of Physics and Technology</a>, Wuhan University'
+      heading: '<a href="https://www.whu.edu.cn/">Wuhan University</a>'
       lines:
         - "B.S. in Physics"
         - "Research: Condensed Matter Physics Experiment, AI for Computational Physics"
         - "Dissertation: Constructing Tight-binding Model Based on Deep Learning"
+        - 'Advisors: Prof. <a href="http://yuan.whu.edu.cn">Shengjun Yuan</a> and Prof. <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a>'
         - "Sept. 2020 - Jun. 2024"
 
 industry:
