@@ -4,7 +4,7 @@
  */
 (function () {
   var nodes = document.querySelectorAll(
-    "[data-hf-downloads], [data-model-pulse]"
+    "[data-hf-downloads], [data-model-pulse], [data-github-stars]"
   );
   if (!nodes.length) return;
 
@@ -40,22 +40,35 @@
     );
   }
 
+  function githubStarsBadgeUrl(repo) {
+    var api = "https://api.github.com/repos/" + repo;
+    return (
+      "https://img.shields.io/badge/dynamic/json?url=" +
+      encodeURIComponent(api) +
+      "&query=%24.stargazers_count&label=s"
+    );
+  }
+
   function apply(node, count) {
     node.textContent = formatCount(count);
     var anchor = node.closest("a");
     if (anchor) {
       var pulseModel = node.getAttribute("data-model-pulse");
-      var model = pulseModel || node.getAttribute("data-hf-downloads");
-      anchor.title = (model ? model + " · " : "") + count.toLocaleString("en-US") +
-        (pulseModel
-          ? " aggregated family downloads all time (Model Pulse)"
-          : " downloads last month on Hugging Face");
+      var githubRepo = node.getAttribute("data-github-stars");
+      var target = pulseModel || githubRepo || node.getAttribute("data-hf-downloads");
+      var suffix = pulseModel
+        ? " aggregated family downloads all time (Model Pulse)"
+        : githubRepo
+          ? " stars on GitHub"
+          : " downloads last month on Hugging Face";
+      anchor.title = (target ? target + " · " : "") + count.toLocaleString("en-US") + suffix;
     }
   }
 
   function refresh(node) {
     var pulseModel = node.getAttribute("data-model-pulse");
-    var model = pulseModel || node.getAttribute("data-hf-downloads");
+    var githubRepo = node.getAttribute("data-github-stars");
+    var model = pulseModel || githubRepo || node.getAttribute("data-hf-downloads");
     if (!model) return;
 
     var url = pulseModel
@@ -63,7 +76,9 @@
           pulseModel,
           node.getAttribute("data-model-pulse-field") || "fam_all"
         )
-      : badgeUrl(model);
+      : githubRepo
+        ? githubStarsBadgeUrl(githubRepo)
+        : badgeUrl(model);
 
     fetch(url, { credentials: "omit" })
       .then(function (res) {

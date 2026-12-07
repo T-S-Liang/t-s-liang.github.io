@@ -7,9 +7,9 @@ author_profile: false
 
 <style>
 .gallery-page {
-  max-width: 1100px;
+  max-width: 920px;
   margin: 0 auto;
-  padding: 0 1rem 3rem;
+  padding: 36px 28px 64px;
 }
 
 .gallery-heading {
@@ -18,29 +18,23 @@ author_profile: false
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.9rem;
-  margin: 0 0 1.2rem;
+  margin: 0 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
 }
 
 .gallery-heading h1 {
-  position: relative;
   margin: 0;
-  padding-bottom: 0.34em;
-  color: var(--hku-green);
-  font-size: 1.62em;
+  color: var(--ink-strong);
+  font-size: 26px;
   font-weight: 700;
-  letter-spacing: 0.4px;
   line-height: 1.3;
 }
 
-.gallery-heading h1::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 62px;
-  height: 4px;
-  border-radius: 4px;
-  background: linear-gradient(90deg, var(--hku-green), var(--hku-green-soft));
+@media (max-width: 720px) {
+  .gallery-page {
+    padding: 24px 18px 48px;
+  }
 }
 
 .gallery-lead {
@@ -85,6 +79,24 @@ author_profile: false
   color: var(--ink-strong);
   font-size: 1.02rem;
   font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+
+.gallery-group-title::before {
+  content: "\25BE";
+  display: inline-block;
+  width: 1em;
+  color: var(--ink-muted);
+  transition: transform 0.15s ease;
+}
+
+.gallery-group-title.is-collapsed::before {
+  transform: rotate(-90deg);
+}
+
+.gallery-group-title.is-collapsed + .gallery-grid {
+  display: none;
 }
 
 .gallery-group-title:first-of-type {
@@ -302,6 +314,12 @@ author_profile: false
       });
     }
 
+    function formatTitle(title) {
+      var match = String(title).match(/^(.+?)\s+([\u3000-\u9fff\u3040-\u30ff\uff00-\uffef].*)$/);
+      if (!match) return escapeHtml(title);
+      return escapeHtml(match[1]) + '<br><span style="font-weight:500;opacity:0.92;">' + escapeHtml(match[2]) + '</span>';
+    }
+
     function groupBy(view) {
       var buckets = {};
       MOMENTS.forEach(function (m) {
@@ -318,18 +336,18 @@ author_profile: false
     function render(view) {
       var groups = groupBy(view);
       order = [];
-      body.innerHTML = groups.map(function (group) {
+      body.innerHTML = groups.map(function (group, gi) {
         var tiles = group.items.map(function (m) {
           var index = order.push(m) - 1;
           var sub = view === 'time' ? m.city : m.city + ' · ' + m.year;
           return '<figure class="gallery-tile" tabindex="0" role="button" data-index="' + index + '"' +
             ' aria-label="Open ' + escapeHtml(m.title) + '">' +
             '<img src="' + m.thumb + '" alt="' + escapeHtml(m.title) + '" loading="lazy" width="600" height="600">' +
-            '<figcaption><b>' + escapeHtml(m.title) + '</b><span>' + escapeHtml(sub) + '</span></figcaption>' +
+            '<figcaption><b>' + formatTitle(m.title) + '</b><span>' + escapeHtml(sub) + '</span></figcaption>' +
             '</figure>';
         }).join('');
         var count = group.items.length;
-        return '<h2 class="gallery-group-title">' + escapeHtml(group.key) +
+        return '<h2 class="gallery-group-title' + (gi === 0 ? '' : ' is-collapsed') + '" role="button" tabindex="0" aria-expanded="' + (gi === 0) + '">' + escapeHtml(group.key) +
           ' <small>' + count + (count > 1 ? ' photos' : ' photo') + '</small></h2>' +
           '<div class="gallery-grid">' + tiles + '</div>';
       }).join('');
@@ -340,7 +358,7 @@ author_profile: false
       var m = order[current];
       lbImg.src = m.full;
       lbImg.alt = m.title;
-      lbCaption.innerHTML = '<b>' + escapeHtml(m.title) + '</b><span>' +
+      lbCaption.innerHTML = '<b>' + formatTitle(m.title) + '</b><span>' +
         escapeHtml(m.city) + ', ' + escapeHtml(m.region) + ' &middot; ' + m.year + '</span>';
       lightbox.classList.add('is-open');
       document.body.style.overflow = 'hidden';
@@ -353,12 +371,23 @@ author_profile: false
     }
 
     body.addEventListener('click', function (e) {
+      var title = e.target.closest('.gallery-group-title');
+      if (title) {
+        title.setAttribute('aria-expanded', String(!title.classList.toggle('is-collapsed')));
+        return;
+      }
       var tile = e.target.closest('.gallery-tile');
       if (tile) show(Number(tile.dataset.index));
     });
 
     body.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' && e.key !== ' ') return;
+      var title = e.target.closest('.gallery-group-title');
+      if (title) {
+        e.preventDefault();
+        title.setAttribute('aria-expanded', String(!title.classList.toggle('is-collapsed')));
+        return;
+      }
       var tile = e.target.closest('.gallery-tile');
       if (!tile) return;
       e.preventDefault();

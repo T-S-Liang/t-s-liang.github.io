@@ -6,188 +6,172 @@ where the page sets body_class: home-page.
 {%- endcomment -%}
 {% assign t = site.data.home[page.lang] %}
 {% assign c = site.data.home.common %}
+{% assign author = site.author %}
+{% assign labels = t.profile.labels %}
 
-<div class="about-hero">
-{% if t.hero.badges and t.hero.badges.size > 0 %}
-  <div class="degree-badges about-badges" aria-label="{{ t.hero.badges_label }}">
-{% for badge in t.hero.badges %}
-    <span class="degree-badge degree-badge--{{ badge.kind }}">
-      <span class="degree-badge__label">{{ badge.label }}</span>
-      <span class="degree-badge__value">{{ badge.value }}</span>
-    </span>
-{% endfor %}
-  </div>
-{% endif %}
+<div class="home-home">
+  <!-- ================= Profile ================= -->
+  <header class="home-profile">
+    <div class="home-profile-info">
+      <h1>{{ t.hero.name }} <span class="home-cn-name">{{ t.hero.name_alt }}</span></h1>
+      <p class="home-affiliation">{{ t.hero.affiliation }}</p>
+      <p class="home-profile-links">
+        {% if author.email %}
+        <a href="mailto:{{ author.email }}"><i class="fa fa-fw fa-envelope" aria-hidden="true"></i> {{ labels.email | default: "E-mail" }}</a>
+        {% endif %}
+        {% if author.googlescholar %}
+        <a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> {{ labels.googlescholar | default: "Google Scholar" }}</a>
+        {% endif %}
+        {% if author.github %}
+        <a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> {{ labels.github | default: "GitHub" }}</a>
+        {% endif %}
+        {% if author.linkedin %}
+        <a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> {{ labels.linkedin | default: "LinkedIn" }}</a>
+        {% endif %}
+      </p>
+    </div>
+    {% if author.avatar %}
+    <img class="home-avatar" src="/images/{{ author.avatar }}" alt="{{ t.hero.name }}">
+    {% endif %}
+  </header>
 
-{% if t.hero.tagline and t.hero.tagline != "" %}
-  <p class="about-tagline">{{ t.hero.tagline }}</p>
-{% endif %}
-
-{% for paragraph in t.hero.paragraphs %}
-  <p>{{ paragraph }}</p>
-{% endfor %}
-
-  <div class="about-contact">
-    <i class="fa fa-fw fa-envelope"></i>
-    {{ t.hero.contact.email_label }} {% for address in t.hero.contact.emails %}<a href="mailto:{{ address }}">{{ address }}</a>{% unless forloop.last %}{{ t.hero.contact.email_separator }}{% endunless %}{% endfor %}
+  <!-- ================= Biography ================= -->
+  <h2 class="home-section-title">{{ t.hero.title }}</h2>
+  {% for paragraph in t.hero.paragraphs %}
+  <p class="home-bio">{{ paragraph }}</p>
+  {% endfor %}
+  <div class="home-contact">
+    <span><i class="fa fa-fw fa-envelope" aria-hidden="true"></i> {{ t.hero.contact.email_label }} {% for address in t.hero.contact.emails %}<a href="mailto:{{ address }}">{{ address }}</a>{% unless forloop.last %}{{ t.hero.contact.email_separator }}{% endunless %}{% endfor %}</span>
     <p><span class="contact-inline-icon"><img src="/images/wechat.svg" alt="WeChat logo"></span> {{ t.hero.contact.wechat }}</p>
   </div>
-</div>
 
-<h2 class="about-section-title">{{ t.news.title }}</h2>
+  <!-- ================= News ================= -->
+  <h2 class="home-section-title">{{ t.news.title }}</h2>
+  <div aria-label="{{ t.news.aria_label }}">
+    <ul class="home-news" id="home-news-list">
+      {% for item in t.news.items %}
+      <li>
+        <span class="home-news-date">{{ item.date }}</span>
+        <span class="home-news-tag">{{ item.tag }}</span> {{ item.body }}
+      </li>
+      {% endfor %}
+      {% for item in t.news.earlier %}
+      <li class="home-news-more">
+        <span class="home-news-date">{{ item.date }}</span>
+        <span class="home-news-tag">{{ item.tag }}</span> {{ item.body }}
+      </li>
+      {% endfor %}
+    </ul>
+    {% if t.news.earlier and t.news.earlier.size > 0 %}
+    <button class="home-news-toggle" type="button" data-more="{{ t.news.more_label }}" data-less="{{ t.news.less_label }}" onclick="toggleHomeNews(this)">
+      {{ t.news.more_label }} <i class="fa fa-angle-down" aria-hidden="true"></i>
+    </button>
+    {% endif %}
+  </div>
 
-<div aria-label="{{ t.news.aria_label }}">
-  <ul class="news-list">
-{% for item in t.news.items %}
+  <!-- ================= Education ================= -->
+  <h2 class="home-section-title">{{ t.education.title }}</h2>
+  <div class="home-exp-list">
+    {% for item in t.education.items %}
+    <div class="home-exp">
+      <div class="home-exp-logo">
+        <img loading="lazy" decoding="async" src="{{ item.logo }}" alt="{{ item.logo_alt }}">
+      </div>
+      <div class="home-exp-content">
+        <div class="home-exp-head">
+          <span class="home-exp-title">{{ item.heading }}</span>
+          {% if item.date %}<span class="home-exp-date">{{ item.date }}</span>{% endif %}
+        </div>
+        {% for line in item.lines %}
+        <div class="home-exp-sub">{{ line }}</div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- ================= Industrial Experience ================= -->
+  <h2 class="home-section-title">{{ t.industry.title }}</h2>
+  <div class="home-exp-list">
+    {% for item in t.industry.items %}
+    <div class="home-exp">
+      <div class="home-exp-logo">
+        <img loading="lazy" decoding="async" src="{{ item.logo }}" alt="{{ item.logo_alt }}">
+      </div>
+      <div class="home-exp-content">
+        <div class="home-exp-head">
+          <span class="home-exp-title">{{ item.heading }}</span>
+          {% if item.date %}<span class="home-exp-date">{{ item.date }}</span>{% endif %}
+        </div>
+        {% for line in item.lines %}
+        <div class="home-exp-sub">{{ line }}</div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- ================= Featured Publications ================= -->
+  <h2 class="home-section-title">{{ t.publications.title }}</h2>
+  <p class="home-note">{{ t.publications.lead }}</p>
+
+  {% for paper in c.publications.items %}
+  <div class="home-pub">
+    <div class="home-pub-thumb{% if paper.media.kind == 'grid' %} home-pub-thumb--grid{% endif %}">
+      {% if paper.media.kind == 'grid' %}
+      <div class="home-pub-grid">
+        {% for shot in paper.media.items %}
+        <a href="{{ shot.href | default: shot.src }}">
+          <img src="{{ shot.src }}" alt="{{ shot.alt }}" width="{{ shot.width }}" height="{{ shot.height }}" loading="lazy" decoding="async">
+        </a>
+        {% endfor %}
+      </div>
+      {% else %}
+      <a href="{{ paper.media.href }}">
+        <img src="{{ paper.media.src }}"{% if paper.media.alt %} alt="{{ paper.media.alt }}"{% endif %}{% if paper.media.width %} width="{{ paper.media.width }}" height="{{ paper.media.height }}"{% endif %} loading="lazy" decoding="async">
+      </a>
+      {% endif %}
+    </div>
+    <div class="home-pub-content">
+      <div class="home-pub-title">{{ paper.title }}</div>
+      <div class="home-pub-author">{{ paper.authors }}</div>
+      <div class="home-pub-conf">
+        {% for badge in paper.badges %}<span class="venue-badge{% if badge.kind %} venue-badge--{{ badge.kind }}{% endif %}">{{ badge.text }}{% if badge.note %} <span class="venue-badge__note">{{ badge.note }}</span>{% endif %}</span>{% endfor %}
+      </div>
+      <div class="home-pub-links">
+        {% include home/pills.html links=paper.links %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+
+  <!-- ================= Teaching and Review Services ================= -->
+  <h2 class="home-section-title">{{ t.teaching.title }}</h2>
+  <ul class="home-timeline">
+    {% for course in t.teaching.items %}
     <li>
-      <span class="news-date">{{ item.date }}</span>
-      <span class="news-tag">{{ item.tag }}</span>
-      {{ item.body }}
+      <span>{{ course.text }}</span>
+      <span class="home-year">{{ course.when }}</span>
     </li>
-{% endfor %}
+    {% endfor %}
   </ul>
 
-  <details class="news-more">
-    <summary>{{ t.news.more_label }}</summary>
-    <ul class="news-list">
-{% for item in t.news.earlier %}
-    <li>
-      <span class="news-date">{{ item.date }}</span>
-      <span class="news-tag">{{ item.tag }}</span>
-      {{ item.body }}
-    </li>
-{% endfor %}
-    </ul>
-  </details>
+  <!-- ================= Interesting Facts ================= -->
+  <h2 class="home-section-title">{{ t.facts.title }}</h2>
+  <ul class="home-compact-list">
+    {% for fact in t.facts.items %}
+    <li>{{ fact }}</li>
+    {% endfor %}
+  </ul>
 </div>
 
-{% assign cv_sections = "education,industry" | split: "," %}
-{% for key in cv_sections %}
-{% assign section = t[key] %}
-<h2 class="about-section-title">{{ section.title }}</h2>
-
-<div class="experience-list">
-{% for item in section.items %}
-
-  <div class="experience-item">
-    <div class="experience-logo">
-      <img loading="lazy" decoding="async" src='{{ item.logo }}' alt="{{ item.logo_alt }}">
-    </div>
-    <div class="experience-body">
-      <b>{{ item.heading }}</b>
-{% for line in item.lines %}
-      <span class="experience-date">{{ line }}</span>
-{% endfor %}
-    </div>
-  </div>
-{% endfor %}
-
-</div>
-{% endfor %}
-
-<h2 class="about-section-title">{{ t.publications.title }}</h2>
-<p class="section-lead">{{ t.publications.lead }}</p>
-
-<table class="publication-table" style="width:100%;border:None;border-spacing:0px;border-collapse:separate;margin-right:0;margin-left:0;font-size:0.95em;">
-{% assign paper_count = c.publications.items | size %}
-{% for paper in c.publications.items %}
-
-  <tr>
-    <td style="padding:5px;width:70%;vertical-align:middle;border-right:none;border-bottom:none;">
-      {% for badge in paper.badges %}<span class="venue-badge{% if badge.kind %} venue-badge--{{ badge.kind }}{% endif %}">{{ badge.text }}{% if badge.note %} <span class="venue-badge__note">{{ badge.note }}</span>{% endif %}</span>{% endfor %}
-      <br>
-      <b>{{ paper_count | minus: forloop.index0 }}. "{{ paper.title }}"</b>,
-      <br>
-      {{ paper.authors }}
-{% include home/pills.html links=paper.links %}
-    </td>
-    <td style="padding:10px;width:30%;vertical-align:middle;border-right:none;border-bottom:none;">
-{% if paper.media.kind == 'grid' %}
-      <div style="display:flex;flex-wrap:wrap;gap:2px;width:100%;box-sizing:border-box;">
-{% for shot in paper.media.items %}
-        <a href="{{ shot.href | default: shot.src }}"
-           style="position:relative;width:calc(50% - 1px);padding-top:calc(50% - 1px);display:block;overflow:hidden;border-radius:4px;box-sizing:border-box;">
-          <img src="{{ shot.src }}" alt="{{ shot.alt }}" width="{{ shot.width }}" height="{{ shot.height }}" loading="lazy" decoding="async"
-               style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;">
-        </a>
-{% endfor %}
-      </div>
-{% else %}
-      <a href="{{ paper.media.href }}">
-      <img src="{{ paper.media.src }}"{% if paper.media.alt %} alt="{{ paper.media.alt }}"{% endif %}{% if paper.media.width %} width="{{ paper.media.width }}" height="{{ paper.media.height }}"{% endif %} loading="lazy" decoding="async" style="max-width:100%;height:auto;width:300px;">
-      </a>
-{% endif %}
-    </td>
-  </tr>
-{% endfor %}
-</table>
-
-<h2 class="about-section-title">{{ t.projects.title }} (<a href="{{ c.projects.github_url }}">{{ t.projects.github_label }}</a>)</h2>
-
-<div class="experience-list">
-{% for project in c.projects.items %}
-  <div class="experience-item">
-    <div class="project-logo">
-      <img src='{{ project.logo }}' alt="{{ project.logo_alt }}" loading="lazy" decoding="async">
-      <div class="project-stats">
-{% for stat in project.stats %}
-        <a href="{{ stat.href }}">
-        <img loading="lazy" decoding="async" alt="{{ stat.alt }}" src="{{ stat.src }}">
-        </a>
-{% endfor %}
-      </div>
-    </div>
-    <div class="experience-body">
-      <a class="project-title" href="{{ project.url }}">{{ project.title }}</a>
-{% include home/pills.html links=project.links %}
-    </div>
-  </div>
-{% endfor %}
-</div>
-
-<h3 class="about-subsection-title">{{ t.projects.stats_title }}</h3>
-
-<table class="stats-table" style="font-size:0.92em;">
-  <tr>
-{% for card in c.github_stats %}
-    <td align="center">
- <img loading="lazy" decoding="async" src="{{ card }}" style="max-width:100%;height:auto;">
-    </td>
-{% endfor %}
-  </tr>
-</table>
-
-<h2 class="about-section-title">{{ t.honors.title }}</h2>
-
-<table class="text-table" style="border:none;font-size:0.95em;">
-{% for honor in t.honors.items %}
-  <tr>
-    <td style="border:none;">{{ honor.text }}
-    </td>
-    <td style="border:none;text-align:center;">{{ honor.year }}
-    </td>
-  </tr>
-{% endfor %}
-</table>
-
-<h2 class="about-section-title">{{ t.teaching.title }}</h2>
-<table class="text-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:0;margin-left:0;font-size:0.95em;">
-{% for course in t.teaching.items %}
-  <tr>
-    <td style="padding:8px;width:70%;vertical-align:middle;border:none;">{{ course.text }}
-    </td>
-    <td style="padding:8px;width:30%;vertical-align:right;border:none;"> {{ course.when }}
-    </td>
-  </tr>
-{% endfor %}
-</table>
-
-<h2 class="about-section-title">{{ t.facts.title }}</h2>
-
-<ul class="facts-list">
-{% for fact in t.facts.items %}
-  <li>{{ fact }}</li>
-{% endfor %}
-</ul>
-
-<hr class="section-divider">
+<script>
+function toggleHomeNews(btn) {
+  var list = document.getElementById('home-news-list');
+  if (!list) return;
+  var expanded = list.classList.toggle('expanded');
+  var label = expanded ? btn.getAttribute('data-less') : btn.getAttribute('data-more');
+  var icon = expanded ? 'fa-angle-up' : 'fa-angle-down';
+  btn.innerHTML = label + ' <i class="fa ' + icon + '" aria-hidden="true"></i>';
+}
+</script>

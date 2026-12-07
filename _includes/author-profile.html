@@ -65,7 +65,7 @@
       {% if author.steam %}
         <li><a href="https://steamcommunity.com/id/{{ author.steam }}"><i class="fab fa-fw fa-steam-square" aria-hidden="true" style="color:rgb(124, 116, 230)"></i> Steam &zwnj; </a></li>
       {% endif %}
-      {% if author.cv %}
+      {% if author.cv and author.cv != "" %}
       <li><a href="{{ author.cv }}"><i class="fa fa-fw fa-id-badge" aria-hidden="true"
             style="color:rgb(197, 233, 181)"></i>
           {{ profile.labels.cv | default: "CV/Résumé" }} &zwnj; </a></li>

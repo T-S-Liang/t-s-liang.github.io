@@ -4,7 +4,8 @@ mathjax: false
 permalink: /
 title: "Greetings! This is Shuang Liang | 梁爽"
 excerpt: "About me"
-author_profile: true
+description: "Shuang Liang (Tim) is a PhD student at HKU working on representation learning, generative models, and embodied AI."
+author_profile: false
 body_class: home-page
 lang_alt: "/zh/"
 lang: en

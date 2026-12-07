@@ -16,7 +16,7 @@ publications:
         - text: "Preprint 2026"
           kind: preprint
       title: "SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations"
-      authors: '<u>Shuang Liang</u>†, Lejun Liao†, Shiyuan Zhang†, Max C. Zhang, Xiaolong Luo, Han Wang, Stefano Anzellotti and Yuan Yuan*.'
+      authors: '<u>Shuang Liang</u>†, Lejun Liao†, Shiyuan Zhang†, Max C. Zhang, Xiaolong Luo, Han Wang, Stefano Anzellotti and Yuan Yuan.'
       links:
         - { label: "PDF", url: "/files/SAGE.pdf", icon: pdf }
         - { label: "Project Page", url: "https://tsliang.top/SAGE/", icon: window }
@@ -35,7 +35,7 @@ publications:
         - text: "NeurIPS 2026 E&D"
           kind: conference
       title: "From Pixels to Concepts: Do Segmentation Models Understand What They Segment?"
-      authors: '<u>Shuang Liang</u>†, Zeqing Wang†, Yuxian Li†, Xihui Liu and Han Wang*.'
+      authors: '<u>Shuang Liang</u>†, Zeqing Wang†, Yuxian Li†, Xihui Liu and Han Wang.'
       links:
         - { label: "PDF", url: "/files/CAFE.pdf", icon: pdf }
         - { label: "Poster", url: "/files/CAFE_NeurIPS_Poster.png", icon: fa-image }
@@ -54,7 +54,7 @@ publications:
     - badges:
         - text: "IEDM 2025"
       title: "A Monolithic Reconfigurable RRAM CIM Array Integrating PUF, TRNG, and a Lightweight Block Cipher for Secure Edge AI"
-      authors: 'Songqi Wang†, <u>Shuang Liang†</u>, Shaonan Wu†, Zhiqi Yang, Jichang Yang, Xinyuan Zhang, Yi Li, Yuhao Zhang*, Zhongrui Wang*, Aoyang Zhang* and Han Wang*.'
+      authors: 'Songqi Wang†, <u>Shuang Liang†</u>, Shaonan Wu†, Zhiqi Yang, Jichang Yang, Xinyuan Zhang, Yi Li, Yuhao Zhang, Zhongrui Wang, Aoyang Zhang and Han Wang.'
       links:
         - label: "Google Scholar"
           url: "https://scholar.google.com.hk/citations?view_op=view_citation&hl=zh-CN&user=L236mPUAAAAJ&citation_for_view=L236mPUAAAAJ:9yKSN-GCB0IC"
@@ -74,7 +74,7 @@ publications:
         - text: "ECCV Workshop 2026"
           kind: workshop
       title: "SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation"
-      authors: '<u>Shuang Liang</u>†, Jing He†, Lejun Liao, Chuanmeizhi Wang, Guo Zhang, Yingcong Chen and Yuan Yuan*.'
+      authors: '<u>Shuang Liang</u>†, Jing He†, Lejun Liao, Chuanmeizhi Wang, Guo Zhang, Yingcong Chen and Yuan Yuan.'
       links:
         - { label: "PDF", url: "/files/SDPose.pdf", icon: pdf }
         - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
@@ -102,6 +102,24 @@ publications:
             title: "SDPose family · aggregated downloads all time via Model Pulse",
             blank: true
           }
+        - {
+            label: "GitHub stars",
+            url: "https://github.com/T-S-Liang/SDPose-OOD/stargazers",
+            mark_text: "183",
+            mark_kind: stars,
+            github_repo: "T-S-Liang/SDPose-OOD",
+            title: "T-S-Liang/SDPose-OOD · stars on GitHub",
+            blank: true
+          }
+        - {
+            label: "ComfyUI Node stars",
+            url: "https://github.com/judian17/ComfyUI-SDPose-OOD/stargazers",
+            mark_text: "322",
+            mark_kind: stars,
+            github_repo: "judian17/ComfyUI-SDPose-OOD",
+            title: "judian17/ComfyUI-SDPose-OOD · stars on GitHub",
+            blank: true
+          }
       media:
         kind: grid
         items:
@@ -115,7 +133,7 @@ publications:
           note: "JCR Q1, CAS Q2"
           kind: journal
       title: 'Saturable Absorption of Few-layer WS<sub>2</sub> and WSe<sub>2</sub> at Exciton Resonance'
-      authors: '<u>Shuang Liang</u>, Yuze Lu, Haimu Liu, Xiaohe Shang, Jiamin Ji, Rongguang Du, Yiling Yu and Shunping Zhang*.'
+      authors: '<u>Shuang Liang</u>, Yuze Lu, Haimu Liu, Xiaohe Shang, Jiamin Ji, Rongguang Du, Yiling Yu and Shunping Zhang.'
       links:
         - { label: "PDF", url: "/files/OE25.pdf", icon: pdf }
         - { label: "Optica", url: "https://doi.org/10.1364/OE.539834", icon: "/images/optica-symbol.svg", icon_alt: "Optica icon" }

@@ -19,64 +19,63 @@ profile:
     cv: "简历"
 
 hero:
+  name: "梁爽"
+  name_alt: "Shuang Liang / Tim"
+  affiliation: '博士研究生，<span class="home-org">香港大学</span>'
+  title: "个人简介"
   badges: []
   badges_label: "学位"
   tagline: ""
   paragraphs:
-    - '我是香港大学博士生，导师为 Han Wang 教授。来港大之前，我在武汉大学取得物理学学士学位。我的研究方向是<strong>表征学习</strong>、<strong>生成模型</strong>与<strong>具身智能</strong>。'
+    - '你好！我是<a href="https://www.hku.hk/">香港大学（HKU）</a>在读博士生，师从汪涵老师。在此之前，我本科毕业于<a href="https://www.whu.edu.cn/">武汉大学（WHU）</a>物理学专业。目前主要研究<strong>表征学习</strong>、<strong>生成模型</strong>和<strong>具身智能</strong>。'
   contact:
-    email_label: "邮箱："
+    email_label: "欢迎随时交流或探讨合作，发邮件找我就好："
     emails:
       - tsliang2001@gmail.com
       - sliang57@connect.hku.hk
       - liangshuang@whu.edu.cn
     email_separator: " 或 "
-    wechat: '也欢迎关注我的微信公众号 <strong>@Teemo.log</strong>，我在那里写一些日常记录和个人思考，内容均为中文。'
+    wechat: '也可以关注我的微信公众号 <strong>@Teemo.log</strong>，偶尔会发些日常随笔和想法。'
 
 news:
   title: "最新动态"
   aria_label: "最新动态"
-  more_label: "更早的动态"
+  more_label: "展开更多"
+  less_label: "收起"
   # 从新到旧。items 直接显示，earlier 折叠在「更早的动态」里，
   # 所以 items 里的日期必须都比 earlier 里的新。
   items:
     - date: "[10/2026]"
       tag: "📃 新工作："
-      body: '我们的新工作 <a href="https://arxiv.org/pdf/2609.39635">SAGE</a> 已上线 arXiv！SAGE 发现目标数据特有的显著因子，并以此为条件，在保留目标特征的同时生成多样化样本。欢迎阅读！'
+      body: '新工作 <a href="https://arxiv.org/pdf/2609.39635">SAGE</a> 挂上 arXiv 啦，主要做目标数据显著因子的发现与条件生成，欢迎看看！'
     - date: "[10/2026]"
       tag: "🎉 SDPose 入选 WACV 2027："
       body: '论文 <a href="https://arxiv.org/abs/2509.24980">SDPose</a> 被 <a href="https://wacv.thecvf.com/">WACV 2027</a> 接收。'
     - date: "[09/2026]"
       tag: "🎉 CAFE 入选 NeurIPS 2026 E&D："
-      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。'
-    - date: "[09/2026]"
-      tag: "🍻 IEDM '26："
-      body: "一篇论文被 IEDM 2026 接收。恭喜继昌、Xinyuan 和松琦！"
+      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢泽卿和昱贤一路的并肩合作！'
     - date: "[08/2026]"
       tag: "🎉 SDPose 亮相 ECCV 2026 Workshop："
-      body: '我们将在 ECCV 2026 <a href="https://human-motion-world-model.github.io/">Human Motion-Informed World Models and Socially Intelligent Action (HuMoWM)</a> workshop 上展示 SDPose（瑞典马尔默，non-archival）。如果你也在现场，欢迎来聊。'
+      body: '我们会在 ECCV 2026 的 <a href="https://human-motion-world-model.github.io/">HuMoWM</a> workshop 上展示 SDPose（瑞典马尔默，non-archival），在现场的话欢迎来聊！'
   earlier:
     - date: "[05/2026]"
       tag: "📃 新工作："
       body: '新论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 已挂上 arXiv。'
     - date: "[04/2026]"
       tag: "🚀 SDPose 被 Comfy Org 官方收录："
-      body: 'SDPose 现已被 ComfyUI 原生支持。可以看<a href="https://docs.comfy.org/tutorials/utility/pose-detection-sdpose">官方教程</a>、Comfy-Org 的 <a href="https://huggingface.co/Comfy-Org/SDPose">HF 模型</a>，也可以直接跑<a href="https://comfy.org/workflows/utility_sdpose_ood_image_to_pose-5489b3cf2ac1/">开箱即用的 OOD Image-to-Pose 工作流</a>。'
-    - date: "[10/2025]"
-      tag: "🎉 SDPose-OOD 被社区注意到了："
-      body: '感谢社区开发者为 SDPose-OOD 做了 ComfyUI 节点，让它更容易接入创作流程。🙌 传送门：<a href="https://github.com/judian17/ComfyUI-SDPose-OOD">ComfyUI Node SDPose-OOD</a>。'
+      body: 'SDPose 已被 ComfyUI 原生支持！可以看<a href="https://docs.comfy.org/tutorials/utility/pose-detection-sdpose">官方教程</a>、Comfy-Org 的 <a href="https://huggingface.co/Comfy-Org/SDPose">HF 模型</a>，也可以直接体验 <a href="https://comfy.org/workflows/utility_sdpose_ood_image_to_pose-5489b3cf2ac1/">OOD Image-to-Pose 工作流</a>。'
     - date: "[10/2025]"
       tag: "🚀 SDPose 开源："
-      body: '代码与模型均已发布：<a href="https://github.com/T-S-Liang/SDPose-OOD">GitHub 仓库</a> | <a href="https://huggingface.co/teemosliang/SDPose-Body">HF 模型（Body）</a> | <a href="https://huggingface.co/teemosliang/SDPose-Wholebody">HF 模型（WholeBody）</a>。'
+      body: '代码和权重均已开源：<a href="https://github.com/T-S-Liang/SDPose-OOD">GitHub 仓库</a> | <a href="https://huggingface.co/teemosliang/SDPose-Body">HF 模型（Body）</a> | <a href="https://huggingface.co/teemosliang/SDPose-Wholebody">HF 模型（WholeBody）</a>。'
     - date: "[09/2025]"
       tag: "🍻 IEDM '25："
-      body: "一篇论文被 IEDM 2025 接收。感谢 Han Wang 教授、Aoyang Zhang 教授和 Zhongrui Wang 教授的指导，也感谢松琦和继昌一路顺畅的合作。"
+      body: "一篇论文被 IEDM 2025 接收。感谢汪老师、张老师和王老师的指导，也感谢松琦师兄和佶昌师兄的合作。"
     - date: "[09/2025]"
       tag: "📃 新论文："
-      body: "新工作 <strong>SDPose</strong> 探索如何利用扩散先验做域外与鲁棒的姿态估计。非常兴奋能把这份工作分享出来，感谢 Guo Zhang 博士、Yingcong Chen 教授和 Yuan Yuan 教授的悉心指导。"
+      body: "新工作 <strong>SDPose</strong> 发布了，尝试利用扩散先验做跨域、更鲁棒的姿态估计。很开心能分享出来，感谢果哥、陈老师和袁老师的指导，也感谢何晶学姐的合作与支持。"
     - date: "[01/2025]"
       tag: "🍻 Optics Express '25："
-      body: "本科阶段的一篇工作被 Optics Express 接收。感谢张老师的悉心指导，也感谢雨泽和海牧的合作与支持。"
+      body: "本科阶段的一篇工作被 Optics Express 接收。感谢张老师的指导，也感谢雨泽和海牧的合作与支持。"
 
 
 education:
@@ -85,19 +84,19 @@ education:
     - logo: "/images/hkulogo.png"
       logo_alt: "香港大学校徽"
       heading: '<a href="https://www.hku.hk/">香港大学</a>'
+      date: "2024 年 10 月 至今"
       lines:
         - "电机电子工程博士研究生"
         - "研究方向：计算机视觉、表征学习、生成模型"
-        - "2024 年 10 月 至今"
     - logo: "/images/WHU.png"
       logo_alt: "武汉大学校徽"
       heading: '<a href="https://www.whu.edu.cn/">武汉大学</a>'
+      date: "2020 年 9 月 - 2024 年 6 月"
       lines:
         - "物理学理学学士"
-        - "研究方向：凝聚态物理实验、面向计算物理的人工智能"
-        - "毕业论文：基于深度学习构建紧束缚模型"
-        - '指导老师：<a href="http://yuan.whu.edu.cn">Shengjun Yuan</a> 教授与 <a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">Shunping Zhang</a> 教授'
-        - "2020 年 9 月 - 2024 年 6 月"
+        - "研究方向：凝聚态物理实验、AI for 计算物理"
+        - "毕业论文：基于深度学习构建紧束缚模型（<strong>优秀本科毕业论文，前 5%</strong>）"
+        - '指导老师：<a href="http://yuan.whu.edu.cn">袁声军</a>老师、<a href="http://jszy.whu.edu.cn/zhangshunping/en/index.htm#">张顺平</a>老师'
 
 industry:
   title: "工业界经历"
@@ -105,23 +104,23 @@ industry:
     - logo: "/images/tencent-logo.png"
       logo_alt: "腾讯 logo"
       heading: "腾讯，AI 游戏引擎部"
+      date: "2026 年 8 月 - 2026 年 11 月"
       lines:
         - "研究实习生"
-        - "课题：三维动作生成"
-        - "带教：Dr. Ronghui Li"
-        - "2026 年 8 月 - 2026 年 11 月"
+        - "方向：3D 动作生成"
+        - "Mentor：Dr. Ronghui Li"
     - logo: "/images/genra-logo.png"
       logo_alt: "Genra.ai logo"
       heading: 'Rama Alpaca（<a href="https://genra.ai">Genra.ai</a>）'
+      date: "2024 年 2 月 - 2024 年 8 月"
       lines:
         - "研究实习生"
-        - "课题：动画角色的姿态估计"
-        - '带教：<a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a> 博士。指导：<a href="https://yyuanad.github.io">Yuan Yuan</a> 教授与 <a href="https://www.yingcong.me">Yingcong Chen</a> 教授。'
-        - "2024 年 2 月 - 2024 年 8 月"
+        - "方向：动画角色姿态估计"
+        - 'Mentor：<a href="https://guozhang.mit.edu/guos-personal-home">张果</a>博士；指导：<a href="https://yyuanad.github.io">袁园</a>老师、<a href="https://www.yingcong.me">陈颖聪</a>老师'
 
 publications:
   title: "代表性论文"
-  lead: '这里列出第一作者与共同第一作者的工作。完整列表见<a href="/publications">论文</a>页面或我的 <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=L236mPUAAAAJ">Google Scholar</a>。<br>† 表示同等贡献，* 表示通讯作者。'
+  lead: '这里列出第一作者与共同第一作者的工作。完整列表见<a href="/publications">论文</a>页面或我的 <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=L236mPUAAAAJ">Google Scholar</a>。<br>† 表示同等贡献。'
 
 projects:
   title: "代表性开源项目"
@@ -149,8 +148,9 @@ teaching:
 facts:
   title: "关于我的一些小事"
   items:
-    - "我叫梁爽，「爽」取的是我出生那个季节的天气，凉爽舒服。这个名字听上去偏女生，所以没见面之前常常有人以为我是女孩子。我更常用的名字是 Tim，是英文名，不在身份证上。"
-    - "童年和少年时代在黄河边度过，大学四年在长江边，现在则在珠江边工作。三条河，三段人生，某种意义上也算顺流而下。"
-    - "音乐占据了我大部分空闲时间。乡村、日摇、华语民谣，基本上以吉他为核心的都听，流行、嘻哈和电子也来者不拒。我是 Taylor Swift、Adele、Billie Eilish 和 Beyoncé 的粉丝，随时可以聊音乐。"
-    - "顺理成章地，我也是个动画爱好者，而且口味和歌单如出一辙：《BanG Dream!》《孤独摇滚！》《吹响吧！上低音号》，讲的都是那些只有靠乐器才说得出口的人。"
-    - "本科在武大时我很喜欢中文辩论，做过物理学院辩论队（2020 级）队长，也牵头办过院里的「寻理杯」辩论赛。"
+    - "我叫梁爽，「爽」取自出生那会儿秋高气爽的天气。名字听起来偏女生，没见面之前经常被人当成女孩子。平时大家一般叫我 Tim。"
+    - "小时候在黄河边长大，本科四年待在长江边，现在在珠江边读博，刚好一路从北到南。"
+    - "空闲时间基本都在听歌。乡村、日摇、华语民谣这类偏吉他的听得最多，流行、嘻哈、电子也听。很喜欢 Taylor Swift、Adele、Billie Eilish 和 Beyoncé，欢迎聊音乐！"
+    - "我也是个动漫迷，尤其喜欢《BanG Dream!》《孤独摇滚！》《吹响吧！上低音号》这类音乐番。"
+    - "本科在武大时很喜欢中文辩论，做过物理学院辩论队（2020 级）队长，也牵头办过武大校内很有影响力的「寻理杯」辩论赛。"
+    - "从最底层的凝聚态物理，到电子方向的存算一体芯片，再到现在的计算机视觉和深度学习，这三层技术栈我都实打实做过研究。回过头看是很奇妙的一段经历，也很珍惜每个阶段遇到的老师、mentor 和合作者，感谢大家一路的帮助和陪伴。"

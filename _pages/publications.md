@@ -136,16 +136,37 @@ author_profile: false
 
 .publication-table {
   width: 100% !important;
-  border-spacing: 0 0.45rem !important;
-  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border-collapse: collapse !important;
+}
+
+.publication-table tr {
+  border-bottom: 1px dashed var(--line);
+}
+
+.publication-table tr:last-child {
+  border-bottom: none;
 }
 
 .publication-table td {
-  padding: 0.62rem 0.9rem !important;
-  border: 1px solid var(--line-strong) !important;
-  border-radius: 6px;
-  background: var(--surface-sunken);
+  padding: 16px 0 !important;
+  border: none !important;
+  background: transparent;
   vertical-align: middle;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+.publication-table td b {
+  color: var(--ink-strong);
+  font-size: 15.5px;
+}
+
+.publication-table td u {
+  color: var(--ink-strong);
+  font-weight: 650;
+  text-decoration: none;
 }
 
 @media (max-width: 768px) {

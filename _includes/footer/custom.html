@@ -1,5 +1,28 @@
 <!-- start custom footer snippets -->
-{% include base_path %}
-<a href="tsliang.top"> Down to earth. &zwnj;
-</a>
+{%- comment -%}Visitor counter is a third-party script, so it only loads on the homepage.{%- endcomment -%}
+{% if page.body_class == 'home-page' %}
+<div class="visitor-map">
+  <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=K10yv6dEm4ivePEN27KQOESQlGsHYmXs018HfFxa_20&cl=ffffff&w=a"></script>
+</div>
+<script>
+  /* Point the widget's total-visits text at my own MapMyVisitors analytics page. */
+  (function () {
+    var STATS_URL = 'https://mapmyvisitors.com/web/1c9yc';
+    function link() {
+      var a = document.getElementById('mapmyvisitors-widget');
+      if (!a) return false;
+      a.setAttribute('href', STATS_URL);
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+      a.setAttribute('title', 'View visitor analytics');
+      return true;
+    }
+    if (link()) return;
+    var tries = 0;
+    var timer = setInterval(function () {
+      if (link() || ++tries > 50) clearInterval(timer);
+    }, 200);
+  })();
+</script>
+{% endif %}
 <!-- end custom footer snippets -->
