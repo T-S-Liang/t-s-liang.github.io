@@ -25,6 +25,9 @@ where the page sets body_class: home-page.
         {% if author.github %}
         <a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> {{ labels.github | default: "GitHub" }}</a>
         {% endif %}
+        {% if author.twitter %}
+        <a href="https://x.com/{{ author.twitter }}"><svg class="home-x-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> {{ labels.twitter | default: "X" }}</a>
+        {% endif %}
         {% if author.linkedin %}
         <a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> {{ labels.linkedin | default: "LinkedIn" }}</a>
         {% endif %}

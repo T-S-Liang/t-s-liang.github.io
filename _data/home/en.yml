@@ -99,7 +99,8 @@ industry:
       lines:
         - "Student Research Intern"
         - "Topic: Pose Estimation on Animated Characters"
-        - 'Mentor: Dr. <a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a>. Advisors: Prof. <a href="https://yyuanad.github.io">Yuan Yuan</a> and Prof. <a href="https://www.yingcong.me">Yingcong Chen</a>.'
+        - 'Mentor: Dr. <a href="https://guozhang.mit.edu/guos-personal-home">Guo Zhang</a>'
+        - 'Advisors: Prof. <a href="https://yyuanad.github.io">Yuan Yuan</a> and Prof. <a href="https://www.yingcong.me">Yingcong Chen</a>'
 
 publications:
   title: "Featured Publications"

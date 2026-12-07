@@ -1106,3 +1106,80 @@ body {
   #main.no-sidebar {
     padding: 24px 18px 48px;
   }}
+
+/* X (Twitter) logo in the profile link pills. */
+.home-x-icon {
+  width: 0.95em;
+  height: 0.95em;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+/* Collapsed-menu button: match the round language/theme toggles instead of the old solid block. */
+.masthead .greedy-nav button {
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  width: 2rem;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background-color: var(--surface-raised);
+  color: var(--ink);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.masthead .greedy-nav button:hover {
+  border-color: var(--pill-hover-border);
+  background-color: var(--pill-hover);
+}
+
+.masthead .greedy-nav button .navicon,
+.masthead .greedy-nav button .navicon::before,
+.masthead .greedy-nav button .navicon::after {
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--ink);
+}
+
+.masthead .greedy-nav button .navicon::before {
+  top: -5px;
+}
+
+.masthead .greedy-nav button .navicon::after {
+  bottom: -5px;
+}
+
+.masthead .greedy-nav button.close .navicon {
+  background: transparent;
+}
+
+.masthead .greedy-nav button.close .navicon::before,
+.masthead .greedy-nav button.close .navicon::after {
+  top: 0;
+  bottom: auto;
+  background: var(--ink);
+}
+
+.masthead .greedy-nav .hidden-links {
+  margin-top: 12px;
+  padding: 6px;
+  border-radius: 10px;
+  background: var(--surface-raised);
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.masthead .greedy-nav .hidden-links a {
+  border-radius: 6px;
+  color: var(--ink);
+}
+
+.masthead .greedy-nav .hidden-links a:hover {
+  background: var(--pill-hover);
+  color: var(--accent);
+}

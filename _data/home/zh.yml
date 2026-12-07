@@ -16,6 +16,7 @@ profile:
     researchgate: "ResearchGate"
     linkedin: "领英"
     github: "Github"
+    twitter: "X"
     cv: "简历"
 
 hero:
@@ -116,7 +117,8 @@ industry:
       lines:
         - "研究实习生"
         - "方向：动画角色姿态估计"
-        - 'Mentor：<a href="https://guozhang.mit.edu/guos-personal-home">张果</a>博士；指导：<a href="https://yyuanad.github.io">袁园</a>老师、<a href="https://www.yingcong.me">陈颖聪</a>老师'
+        - 'Mentor：<a href="https://guozhang.mit.edu/guos-personal-home">张果</a>博士'
+        - '指导：<a href="https://yyuanad.github.io">袁园</a>老师、<a href="https://www.yingcong.me">陈颖聪</a>老师'
 
 publications:
   title: "代表性论文"
