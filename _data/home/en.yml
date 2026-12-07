@@ -36,7 +36,7 @@ news:
       body: 'Our paper <a href="https://arxiv.org/abs/2509.24980">SDPose</a> has been accepted to <a href="https://wacv.thecvf.com/">WACV 2027</a>.'
     - date: "[09/2026]"
       tag: "🎉 CAFE @ NeurIPS 2026 E&D:"
-      body: 'Our paper <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> has been accepted to the <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track. Big thanks to Zeqing and Yuxian for the great collaboration!'
+      body: 'Our paper <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> has been accepted to the <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track. Big thanks to <a href="https://zeqing-wang.github.io">Zeqing</a> and Yuxian for the great collaboration!'
     - date: "[08/2026]"
       tag: "🎉 SDPose @ ECCV 2026 Workshop:"
       body: 'We will present <strong>SDPose</strong> at the ECCV 2026 Workshop on <a href="https://human-motion-world-model.github.io/">Human Motion-Informed World Models and Socially Intelligent Action (HuMoWM)</a> in Malmö, Sweden (non-archival). Come say hi if you are around!'
@@ -52,10 +52,10 @@ news:
       body: 'Major code and model release now available: <a href="https://github.com/T-S-Liang/SDPose-OOD">GitHub Repository</a> | <a href="https://huggingface.co/teemosliang/SDPose-Body">HF Model (Body)</a> | <a href="https://huggingface.co/teemosliang/SDPose-Wholebody">HF Model (WholeBody)</a>.'
     - date: "[09/2025]"
       tag: "🍻 IEDM '25:"
-      body: "One paper accepted by IEDM 2025. Thank Professor Han Wang, Professor Aoyang Zhang, and Professor Zhongrui Wang for their invaluable guidance, and thank Songqi and Jichang for the smooth collaboration."
+      body: "One paper accepted by IEDM 2025. Thank Professor Han Wang, Professor Aoyang Zhang, and Professor Zhongrui Wang for their invaluable guidance, and thank <a href=\"https://wangsongq.github.io\">Songqi</a> and <a href=\"https://yangjc97.github.io\">Jichang</a> for the smooth collaboration."
     - date: "[09/2025]"
       tag: "📃 New paper release:"
-      body: "Check out our new work <strong>SDPose</strong> on exploiting the diffusion priors for OOD and robust pose estimation. I'm sooooo excited to share this work. Thank Dr. Guo Zhang, Professor Yingcong Chen, and Professor Yuan Yuan for their invaluable guidance, and thank Jing He for the great collaboration."
+      body: "Check out our new work <strong>SDPose</strong> on exploiting the diffusion priors for OOD and robust pose estimation. I'm sooooo excited to share this work. Thank Dr. Guo Zhang, Professor Yingcong Chen, and Professor Yuan Yuan for their invaluable guidance, and thank <a href=\"https://jingheya.github.io\">Jing He</a> for the great collaboration."
     - date: "[01/2025]"
       tag: "🍻 Optica Optics Express '25:"
       body: "One paper for my undergraduate research was accepted by Optics Express. Thank Professor Zhang for his invaluable guidance, and thank Yuze and Haimu for their collaboration and support."

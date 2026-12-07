@@ -54,7 +54,7 @@ news:
       body: '论文 <a href="https://arxiv.org/abs/2509.24980">SDPose</a> 被 <a href="https://wacv.thecvf.com/">WACV 2027</a> 接收。'
     - date: "[09/2026]"
       tag: "🎉 CAFE 入选 NeurIPS 2026 E&D："
-      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢泽卿和昱贤一路的并肩合作！'
+      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢<a href="https://zeqing-wang.github.io">泽卿</a>和昱贤一路的并肩合作！'
     - date: "[08/2026]"
       tag: "🎉 SDPose 亮相 ECCV 2026 Workshop："
       body: '我们会在 ECCV 2026 的 <a href="https://human-motion-world-model.github.io/">HuMoWM</a> workshop 上展示 SDPose（瑞典马尔默，non-archival），在现场的话欢迎来聊！'
@@ -70,10 +70,10 @@ news:
       body: '代码和权重均已开源：<a href="https://github.com/T-S-Liang/SDPose-OOD">GitHub 仓库</a> | <a href="https://huggingface.co/teemosliang/SDPose-Body">HF 模型（Body）</a> | <a href="https://huggingface.co/teemosliang/SDPose-Wholebody">HF 模型（WholeBody）</a>。'
     - date: "[09/2025]"
       tag: "🍻 IEDM '25："
-      body: "一篇论文被 IEDM 2025 接收。感谢汪老师、张老师和王老师的指导，也感谢松琦师兄和佶昌师兄的合作。"
+      body: "一篇论文被 IEDM 2025 接收。感谢汪老师、张老师和王老师的指导，也感谢<a href=\"https://wangsongq.github.io\">松琦</a>师兄和<a href=\"https://yangjc97.github.io\">佶昌</a>师兄的合作。"
     - date: "[09/2025]"
       tag: "📃 新论文："
-      body: "新工作 <strong>SDPose</strong> 发布了，尝试利用扩散先验做跨域、更鲁棒的姿态估计。很开心能分享出来，感谢果哥、陈老师和袁老师的指导，也感谢何晶学姐的合作与支持。"
+      body: "新工作 <strong>SDPose</strong> 发布了，尝试利用扩散先验做跨域、更鲁棒的姿态估计。很开心能分享出来，感谢果哥、陈老师和袁老师的指导，也感谢<a href=\"https://jingheya.github.io\">何晶</a>学姐的合作与支持。"
     - date: "[01/2025]"
       tag: "🍻 Optics Express '25："
       body: "本科阶段的一篇工作被 Optics Express 接收。感谢张老师的指导，也感谢雨泽和海牧的合作与支持。"
