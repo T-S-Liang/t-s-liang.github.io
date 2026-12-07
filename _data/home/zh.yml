@@ -19,14 +19,11 @@ profile:
     cv: "简历"
 
 hero:
-  badges:
-    - { kind: whu, label: "本科", value: "武汉大学（2020–2024）" }
-    - { kind: hku, label: "博士", value: "香港大学（2024 至今）" }
+  badges: []
   badges_label: "学位"
-  tagline: '我的研究方向是<strong>表征学习</strong>、<strong>生成模型</strong>与<strong>具身智能</strong>。'
+  tagline: ""
   paragraphs:
-    - '🧑‍🎓 我是香港大学博士生，导师为 Han Wang 教授。'
-    - '🔬 来港大之前，我在武汉大学取得物理学学士学位。'
+    - '我是香港大学博士生，导师为 Han Wang 教授。来港大之前，我在武汉大学取得物理学学士学位。我的研究方向是<strong>表征学习</strong>、<strong>生成模型</strong>与<strong>具身智能</strong>。'
   contact:
     email_label: "邮箱："
     emails:

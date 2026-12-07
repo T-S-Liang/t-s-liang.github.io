@@ -8,6 +8,7 @@ where the page sets body_class: home-page.
 {% assign c = site.data.home.common %}
 
 <div class="about-hero">
+{% if t.hero.badges and t.hero.badges.size > 0 %}
   <div class="degree-badges about-badges" aria-label="{{ t.hero.badges_label }}">
 {% for badge in t.hero.badges %}
     <span class="degree-badge degree-badge--{{ badge.kind }}">
@@ -16,8 +17,11 @@ where the page sets body_class: home-page.
     </span>
 {% endfor %}
   </div>
+{% endif %}
 
+{% if t.hero.tagline and t.hero.tagline != "" %}
   <p class="about-tagline">{{ t.hero.tagline }}</p>
+{% endif %}
 
 {% for paragraph in t.hero.paragraphs %}
   <p>{{ paragraph }}</p>

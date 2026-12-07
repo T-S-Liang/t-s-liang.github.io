@@ -2,14 +2,11 @@
 # (papers, projects, GitHub cards) lives in common.yml.
 
 hero:
-  badges:
-    - { kind: whu, label: "B.S.", value: "WHU (2020–2024)" }
-    - { kind: hku, label: "Ph.D.", value: "HKU (2024–Present)" }
+  badges: []
   badges_label: "Degrees"
-  tagline: 'My research focuses on <strong>representation learning</strong>, <strong>generative models</strong>, and <strong>embodied AI</strong>.'
+  tagline: ""
   paragraphs:
-    - '🧑‍🎓 I’m a PhD student at HKU, supervised by Prof. Han Wang.'
-    - '🔬 Before HKU, I obtained my undergraduate degree in Physics from WHU.'
+    - 'I’m a PhD student at HKU, supervised by Prof. Han Wang. Before HKU, I obtained my undergraduate degree in Physics from WHU. My research focuses on <strong>representation learning</strong>, <strong>generative models</strong>, and <strong>embodied AI</strong>.'
   contact:
     email_label: "Email:"
     emails:
