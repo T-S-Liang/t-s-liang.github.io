@@ -40,15 +40,6 @@
     );
   }
 
-  function githubStarsBadgeUrl(repo) {
-    var api = "https://api.github.com/repos/" + repo;
-    return (
-      "https://img.shields.io/badge/dynamic/json?url=" +
-      encodeURIComponent(api) +
-      "&query=%24.stargazers_count&label=s"
-    );
-  }
-
   function apply(node, count) {
     node.textContent = formatCount(count);
     var anchor = node.closest("a");
@@ -65,38 +56,106 @@
     }
   }
 
-  function refresh(node) {
+  function cacheKey(node) {
+    return (
+      "pill-count:" +
+      (node.getAttribute("data-model-pulse") ||
+        node.getAttribute("data-github-stars") ||
+        node.getAttribute("data-hf-downloads")) +
+      ":" +
+      (node.getAttribute("data-model-pulse-field") || "")
+    );
+  }
+
+  function readCache(node) {
+    try {
+      var raw = window.localStorage.getItem(cacheKey(node));
+      var n = raw ? parseInt(raw, 10) : NaN;
+      return isFinite(n) ? n : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function writeCache(node, count) {
+    try {
+      window.localStorage.setItem(cacheKey(node), String(count));
+    } catch (e) {}
+  }
+
+  function fetchWithTimeout(url, ms) {
+    if (typeof AbortController === "undefined") {
+      return fetch(url, { credentials: "omit" });
+    }
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, ms);
+    return fetch(url, { credentials: "omit", signal: ctrl.signal }).then(
+      function (res) { clearTimeout(timer); return res; },
+      function (err) { clearTimeout(timer); throw err; }
+    );
+  }
+
+  function parseBadge(svg) {
+    var match =
+      svg.match(/aria-label="[^"]*:\s*([\d,]+)"/i) ||
+      svg.match(/<title>[^<:]*:\s*([\d,]+)<\/title>/i);
+    if (!match) throw new Error("count not found");
+    var count = parseInt(match[1].replace(/,/g, ""), 10);
+    if (!isFinite(count)) throw new Error("bad count");
+    return count;
+  }
+
+  function loadCount(node, attempt) {
     var pulseModel = node.getAttribute("data-model-pulse");
     var githubRepo = node.getAttribute("data-github-stars");
-    var model = pulseModel || githubRepo || node.getAttribute("data-hf-downloads");
+
+    var request;
+    if (githubRepo) {
+      // GitHub's API allows cross-origin reads, so no proxy is needed for stars.
+      request = fetchWithTimeout("https://api.github.com/repos/" + githubRepo, 8000)
+        .then(function (res) {
+          if (!res.ok) throw new Error("github " + res.status);
+          return res.json();
+        })
+        .then(function (json) { return json.stargazers_count; });
+    } else {
+      var url = pulseModel
+        ? pulseBadgeUrl(pulseModel, node.getAttribute("data-model-pulse-field") || "fam_all")
+        : badgeUrl(node.getAttribute("data-hf-downloads"));
+      request = fetchWithTimeout(url, 10000)
+        .then(function (res) {
+          if (!res.ok) throw new Error("badge " + res.status);
+          return res.text();
+        })
+        .then(parseBadge);
+    }
+
+    return request.then(function (count) {
+      if (!isFinite(count)) throw new Error("bad count");
+      writeCache(node, count);
+      apply(node, count);
+    }).catch(function () {
+      if (attempt < 2) {
+        return new Promise(function (resolve) {
+          setTimeout(resolve, 1500 * (attempt + 1));
+        }).then(function () { return loadCount(node, attempt + 1); });
+      }
+      // Keep whatever is already shown (last cached value or the static fallback).
+    });
+  }
+
+  function refresh(node) {
+    var model =
+      node.getAttribute("data-model-pulse") ||
+      node.getAttribute("data-github-stars") ||
+      node.getAttribute("data-hf-downloads");
     if (!model) return;
 
-    var url = pulseModel
-      ? pulseBadgeUrl(
-          pulseModel,
-          node.getAttribute("data-model-pulse-field") || "fam_all"
-        )
-      : githubRepo
-        ? githubStarsBadgeUrl(githubRepo)
-        : badgeUrl(model);
+    // Show the last value that loaded successfully while the fresh one is fetched.
+    var cached = readCache(node);
+    if (cached !== null) apply(node, cached);
 
-    fetch(url, { credentials: "omit" })
-      .then(function (res) {
-        if (!res.ok) throw new Error("badge " + res.status);
-        return res.text();
-      })
-      .then(function (svg) {
-        var match =
-          svg.match(/aria-label="[^"]*:\s*([\d,]+)"/i) ||
-          svg.match(/<title>[^<:]*:\s*([\d,]+)<\/title>/i);
-        if (!match) throw new Error("count not found");
-        var count = parseInt(match[1].replace(/,/g, ""), 10);
-        if (!isFinite(count)) throw new Error("bad count");
-        apply(node, count);
-      })
-      .catch(function () {
-        // Keep the static fallback already in the markup.
-      });
+    loadCount(node, 0);
   }
 
   // These badges live below the fold. Do not compete with the first paint.

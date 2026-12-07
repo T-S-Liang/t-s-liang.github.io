@@ -86,7 +86,7 @@ publications:
         - {
             label: "HF downloads / mo",
             url: "https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose",
-            mark_text: "209k",
+            mark_text: "210k",
             mark_kind: downloads,
             hf_model: "Comfy-Org/SDPose",
             title: "Comfy-Org/SDPose · downloads last month on Hugging Face",
@@ -95,7 +95,7 @@ publications:
         - {
             label: "Aggregated downloads",
             url: "https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose",
-            mark_text: "648k",
+            mark_text: "724k",
             mark_kind: downloads,
             pulse_model: "Comfy-Org/SDPose",
             pulse_field: "fam_all",
