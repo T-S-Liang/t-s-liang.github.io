@@ -33,10 +33,10 @@ news:
       body: 'Check out <a href="https://arxiv.org/pdf/2609.39635">SAGE</a>, our new work on discovering salient factors and using them to generate diverse samples that preserve target-specific attributes. Now on arXiv!'
     - date: "[10/2026]"
       tag: "🎉 SDPose @ WACV 2027:"
-      body: 'Our paper <a href="https://arxiv.org/abs/2509.24980">SDPose</a> has been accepted to <a href="https://wacv.thecvf.com/">WACV 2027</a>.'
+      body: 'Our paper <a href="https://arxiv.org/abs/2509.24980">SDPose</a> has been accepted to <a href="https://openreview.net/forum?id=FNKLxVJfYu">WACV 2027</a>.'
     - date: "[09/2026]"
       tag: "🎉 CAFE @ NeurIPS 2026 E&D:"
-      body: 'Our paper <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> has been accepted to the <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track. Big thanks to <a href="https://zeqing-wang.github.io">Zeqing</a> and Yuxian for the great collaboration!'
+      body: 'Our paper <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> has been accepted to the <a href="https://openreview.net/forum?id=XP1FvR8d8X">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track. Big thanks to <a href="https://zeqing-wang.github.io">Zeqing</a> and Yuxian for the great collaboration!'
     - date: "[08/2026]"
       tag: "🎉 SDPose @ ECCV 2026 Workshop:"
       body: 'We will present <strong>SDPose</strong> at the ECCV 2026 Workshop on <a href="https://human-motion-world-model.github.io/">Human Motion-Informed World Models and Socially Intelligent Action (HuMoWM)</a> in Malmö, Sweden (non-archival). Come say hi if you are around!'

@@ -51,10 +51,10 @@ news:
       body: '新工作 <a href="https://arxiv.org/pdf/2609.39635">SAGE</a> 挂上 arXiv 啦，主要做目标数据显著因子的发现与条件生成，欢迎看看！'
     - date: "[10/2026]"
       tag: "🎉 SDPose 入选 WACV 2027："
-      body: '论文 <a href="https://arxiv.org/abs/2509.24980">SDPose</a> 被 <a href="https://wacv.thecvf.com/">WACV 2027</a> 接收。'
+      body: '论文 <a href="https://arxiv.org/abs/2509.24980">SDPose</a> 被 <a href="https://openreview.net/forum?id=FNKLxVJfYu">WACV 2027</a> 接收。'
     - date: "[09/2026]"
       tag: "🎉 CAFE 入选 NeurIPS 2026 E&D："
-      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢<a href="https://zeqing-wang.github.io">泽卿</a>和昱贤一路的并肩合作！'
+      body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://openreview.net/forum?id=XP1FvR8d8X">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢<a href="https://zeqing-wang.github.io">泽卿</a>和昱贤一路的并肩合作！'
     - date: "[08/2026]"
       tag: "🎉 SDPose 亮相 ECCV 2026 Workshop："
       body: '我们会在 ECCV 2026 的 <a href="https://human-motion-world-model.github.io/">HuMoWM</a> workshop 上展示 SDPose（瑞典马尔默，non-archival），在现场的话欢迎来聊！'
