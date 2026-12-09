@@ -962,10 +962,18 @@ table img:not([style*="position:absolute"]) {
 }
 
 body {
-  padding-bottom: 4.5em !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-bottom: 0 !important;
+}
+
+#main {
+  width: 100%;
 }
 
 #main.no-sidebar {
+  width: 100%;
   max-width: 920px;
   margin: 0 auto;
   padding: 36px 28px 24px;
@@ -1045,7 +1053,9 @@ body {
   }}
 
 .page__footer {
-  margin-top: 1.5em !important;
+  position: static !important;
+  float: none !important;
+  margin-top: auto !important;
 }
 
 .page__footer footer {
