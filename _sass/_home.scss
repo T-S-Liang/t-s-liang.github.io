@@ -1223,3 +1223,75 @@ body {
   font-size: 0.75rem;
   color: var(--ink-muted);
 }
+
+/* Inline hover/focus popover for multi-link references (e.g. Xunli Debate). */
+.home-link-menu {
+  position: relative;
+  display: inline-block;
+  outline: none;
+}
+
+.home-link-menu__trigger {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.home-link-menu:hover .home-link-menu__trigger,
+.home-link-menu:focus-within .home-link-menu__trigger {
+  color: var(--accent-hover);
+  text-decoration-style: solid;
+}
+
+.home-link-menu__popup {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translate(-50%, 4px);
+  padding-bottom: 8px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 30;
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+}
+
+.home-link-menu:hover .home-link-menu__popup,
+.home-link-menu:focus-within .home-link-menu__popup {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+.home-link-menu__card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 156px;
+  padding: 6px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface-raised);
+  box-shadow: var(--shadow);
+  white-space: nowrap;
+}
+
+.home-link-menu__card a {
+  display: block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink) !important;
+  text-decoration: none !important;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.home-link-menu__card a:hover {
+  background: var(--pill-hover);
+  color: var(--accent) !important;
+}
