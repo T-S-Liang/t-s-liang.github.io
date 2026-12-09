@@ -1,3 +1,7 @@
 {% include base_path %}
 
 <div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}.</div>
+{%- comment -%}site.time is the moment the site was last built, i.e. the last deploy.{%- endcomment -%}
+<div class="page__footer-updated">
+  {% if page.lang == 'zh' %}最后更新：{{ site.time | date: '%Y 年 %-m 月 %-d 日' }}{% else %}Last updated: {{ site.time | date: '%b %-d, %Y' }}{% endif %}
+</div>

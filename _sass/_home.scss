@@ -1183,3 +1183,11 @@ body {
   background: var(--pill-hover);
   color: var(--accent);
 }
+
+.page__footer-updated {
+  max-width: 920px;
+  margin: 2px auto 0;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
