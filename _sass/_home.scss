@@ -1116,6 +1116,16 @@ body {
 }
 
 /* Collapsed-menu button: match the round language/theme toggles instead of the old solid block. */
+.masthead .greedy-nav {
+  min-width: 0;
+}
+
+.masthead .nav-actions {
+  position: relative;
+  z-index: 15;
+  background: var(--surface);
+}
+
 .masthead .greedy-nav button {
   top: 50%;
   display: flex;
@@ -1130,6 +1140,20 @@ body {
   background-color: var(--surface-raised);
   color: var(--ink);
   transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.masthead .greedy-nav button.hidden {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .masthead .greedy-nav a {
+    margin: 0 0.65rem;
+  }
+
+  .masthead .greedy-nav .hidden-links a {
+    margin: 0;
+  }
 }
 
 .masthead .greedy-nav button:hover {

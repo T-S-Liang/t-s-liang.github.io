@@ -64,14 +64,14 @@ news:
 education:
   title: "Education"
   items:
-    - logo: "/images/hkulogo.png"
+    - logo: "/images/hkulogo.webp"
       logo_alt: "HKU logo"
       heading: '<a href="https://www.hku.hk/">The University of Hong Kong</a>'
       date: "Oct. 2024 - Present"
       lines:
         - "Ph.D. Student in Electrical and Computer Engineering"
         - "Research: Computer Vision, Representation Learning, Generative Models"
-    - logo: "/images/WHU.png"
+    - logo: "/images/WHU.webp"
       logo_alt: "Wuhan University logo"
       heading: '<a href="https://www.whu.edu.cn/">Wuhan University</a>'
       date: "Sept. 2020 - Jun. 2024"
@@ -84,7 +84,7 @@ education:
 industry:
   title: "Industrial Experience"
   items:
-    - logo: "/images/tencent-logo.png"
+    - logo: "/images/tencent-logo.webp"
       logo_alt: "Tencent logo"
       heading: "Tencent, AI Game Engine Department"
       date: "Aug. 2026 - Nov. 2026"
@@ -92,7 +92,7 @@ industry:
         - "Student Research Intern"
         - "Topic: 3D motion generation"
         - "Mentor: Dr. Ronghui Li"
-    - logo: "/images/genra-logo.png"
+    - logo: "/images/genra-logo.webp"
       logo_alt: "Genra.ai logo"
       heading: 'Rama Alpaca (<a href="https://genra.ai">Genra.ai</a>)'
       date: "Feb. 2024 - Aug. 2024"

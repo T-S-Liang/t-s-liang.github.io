@@ -27,6 +27,14 @@
       } catch (e) {}
       label();
     });
+
+    function refreshNav() {
+      window.dispatchEvent(new Event('resize'));
+    }
+    window.addEventListener('load', refreshNav);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(refreshNav);
+    }
   })();
 </script>
 

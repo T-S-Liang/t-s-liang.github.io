@@ -342,7 +342,7 @@ author_profile: false
           var sub = view === 'time' ? m.city : m.city + ' · ' + m.year;
           return '<figure class="gallery-tile" tabindex="0" role="button" data-index="' + index + '"' +
             ' aria-label="Open ' + escapeHtml(m.title) + '">' +
-            '<img src="' + m.thumb + '" alt="' + escapeHtml(m.title) + '" loading="lazy" width="600" height="600">' +
+            '<img src="' + m.thumb + '" alt="' + escapeHtml(m.title) + '" loading="lazy" decoding="async" width="480" height="480">' +
             '<figcaption><b>' + formatTitle(m.title) + '</b><span>' + escapeHtml(sub) + '</span></figcaption>' +
             '</figure>';
         }).join('');

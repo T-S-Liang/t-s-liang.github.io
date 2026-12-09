@@ -123,10 +123,10 @@ publications:
       media:
         kind: grid
         items:
-          - { src: "/images/SDPose_1.webp", href: "/images/SDPose_1.gif", width: 320, height: 427, alt: "SDPose animation 1" }
-          - { src: "/images/SDPose_2.webp", href: "/images/SDPose_2.gif", width: 320, height: 427, alt: "SDPose animation 2" }
-          - { src: "/images/SDPose_3.webp", href: "/images/SDPose_3.gif", width: 320, height: 427, alt: "SDPose animation 3" }
-          - { src: "/images/SDPose_4.webp", href: "/images/SDPose_4.gif", width: 320, height: 427, alt: "SDPose animation 4" }
+          - { src: "/images/SDPose_1.webp", href: "/images/SDPose_1.gif", width: 240, height: 320, alt: "SDPose animation 1" }
+          - { src: "/images/SDPose_2.webp", href: "/images/SDPose_2.gif", width: 240, height: 320, alt: "SDPose animation 2" }
+          - { src: "/images/SDPose_3.webp", href: "/images/SDPose_3.gif", width: 240, height: 320, alt: "SDPose animation 3" }
+          - { src: "/images/SDPose_4.webp", href: "/images/SDPose_4.gif", width: 240, height: 320, alt: "SDPose animation 4" }
 
     - badges:
         - text: "Opt. Express 2025"

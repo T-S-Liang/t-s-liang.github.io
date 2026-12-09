@@ -82,14 +82,14 @@ news:
 education:
   title: "教育经历"
   items:
-    - logo: "/images/hkulogo.png"
+    - logo: "/images/hkulogo.webp"
       logo_alt: "香港大学校徽"
       heading: '<a href="https://www.hku.hk/">香港大学</a>'
       date: "2024 年 10 月 至今"
       lines:
         - "电子与计算机工程博士研究生"
         - "研究方向：计算机视觉、表征学习、生成模型"
-    - logo: "/images/WHU.png"
+    - logo: "/images/WHU.webp"
       logo_alt: "武汉大学校徽"
       heading: '<a href="https://www.whu.edu.cn/">武汉大学</a>'
       date: "2020 年 9 月 - 2024 年 6 月"
@@ -102,7 +102,7 @@ education:
 industry:
   title: "工业界经历"
   items:
-    - logo: "/images/tencent-logo.png"
+    - logo: "/images/tencent-logo.webp"
       logo_alt: "腾讯 logo"
       heading: "腾讯，AI 游戏引擎部"
       date: "2026 年 8 月 - 2026 年 11 月"
@@ -110,7 +110,7 @@ industry:
         - "研究实习生"
         - "方向：3D 动作生成"
         - "Mentor：Dr. Ronghui Li"
-    - logo: "/images/genra-logo.png"
+    - logo: "/images/genra-logo.webp"
       logo_alt: "Genra.ai logo"
       heading: 'Rama Alpaca（<a href="https://genra.ai">Genra.ai</a>）'
       date: "2024 年 2 月 - 2024 年 8 月"
