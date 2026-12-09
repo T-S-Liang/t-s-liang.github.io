@@ -962,14 +962,8 @@ table img:not([style*="position:absolute"]) {
 }
 
 body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
   padding-bottom: 0 !important;
-}
-
-#main {
-  width: 100%;
+  margin-bottom: 0 !important;
 }
 
 #main.no-sidebar {
@@ -1055,7 +1049,11 @@ body {
 .page__footer {
   position: static !important;
   float: none !important;
-  margin-top: auto !important;
+  clear: both !important;
+  margin-top: 1.5rem !important;
+  -webkit-animation: none !important;
+  animation: none !important;
+  opacity: 1 !important;
 }
 
 .page__footer footer {
