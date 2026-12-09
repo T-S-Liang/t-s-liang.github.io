@@ -34,7 +34,7 @@ where the page sets body_class: home-page.
       </p>
     </div>
     {% if author.avatar %}
-    <img class="home-avatar" src="/images/{{ author.avatar }}" alt="{{ t.hero.name }}">
+    <img class="home-avatar" src="/images/{{ author.avatar }}"{% if author.avatar contains '-600.webp' %} srcset="{{ author.avatar | prepend: '/images/' | replace: '-600.webp', '-400.webp' }} 400w, /images/{{ author.avatar }} 600w" sizes="185px"{% endif %} width="185" height="185" alt="{{ t.hero.name }}">
     {% endif %}
   </header>
 
