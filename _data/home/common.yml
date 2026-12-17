@@ -13,8 +13,8 @@
 publications:
   items:
     - badges:
-        - text: "Preprint 2026"
-          kind: preprint
+        - text: "ICLR 2027"
+          kind: conference
       title: "SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations"
       authors: '<u>Shuang Liang</u>†, Lejun Liao†, Shiyuan Zhang†, Max C. Zhang, Xiaolong Luo, Han Wang, Stefano Anzellotti and Yuan Yuan.'
       links:

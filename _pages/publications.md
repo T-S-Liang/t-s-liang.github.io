@@ -298,7 +298,7 @@ author_profile: false
 
   <tr>
     <td style="padding:5px;vertical-align:middle;border-right:none;border-bottom:none;">
-      <span class="venue-badge venue-badge--preprint">Preprint 2026</span>
+      <span class="venue-badge venue-badge--conference">ICLR 2027</span>
       <br>
       <b>6. "SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations"</b>,
       <br>

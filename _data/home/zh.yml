@@ -46,6 +46,9 @@ news:
   # 从新到旧。items 直接显示，earlier 折叠在「更早的动态」里，
   # 所以 items 里的日期必须都比 earlier 里的新。
   items:
+    - date: "[12/2026]"
+      tag: "🎉 SAGE 入选 ICLR 2027："
+      body: '论文 <a href="https://arxiv.org/pdf/2609.39635">SAGE</a> 被 ICLR 2027 接收。'
     - date: "[10/2026]"
       tag: "📃 新工作："
       body: '新工作 <a href="https://arxiv.org/pdf/2609.39635">SAGE</a> 已经放到 arXiv 上，做的是目标数据中显著因子的发现和条件生成。'
@@ -55,10 +58,10 @@ news:
     - date: "[09/2026]"
       tag: "🎉 CAFE 入选 NeurIPS 2026 E&D："
       body: '论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 被 <a href="https://openreview.net/forum?id=XP1FvR8d8X">NeurIPS 2026 Evaluations &amp; Datasets (E&amp;D)</a> Track 接收。感谢<a href="https://zeqing-wang.github.io">泽卿</a>和昱贤。'
+  earlier:
     - date: "[08/2026]"
       tag: "🎉 SDPose 亮相 ECCV 2026 Workshop："
       body: 'SDPose 会在 ECCV 2026 的 <a href="https://human-motion-world-model.github.io/">HuMoWM</a> workshop 上展示（瑞典马尔默，non-archival）。'
-  earlier:
     - date: "[05/2026]"
       tag: "📃 新工作："
       body: '新论文 <a href="https://arxiv.org/abs/2605.09591">From Pixels to Concepts (CAFE)</a> 已挂上 arXiv。'
