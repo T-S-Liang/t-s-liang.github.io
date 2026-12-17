@@ -28,7 +28,7 @@ hero:
   badges_label: "学位"
   tagline: ""
   paragraphs:
-    - '你好！我是<a href="https://www.hku.hk/">香港大学（HKU）</a>在读博士生，师从汪涵老师。在此之前，我本科毕业于<a href="https://www.whu.edu.cn/">武汉大学（WHU）</a>物理学专业。目前主要研究<strong>表征学习</strong>、<strong>生成模型</strong>和<strong>具身智能</strong>。'
+    - '你好！我是<a href="https://www.hku.hk/">香港大学（HKU）</a>在读博士生。在此之前，我本科毕业于<a href="https://www.whu.edu.cn/">武汉大学（WHU）</a>物理学专业。目前主要研究<strong>表征学习</strong>、<strong>生成模型</strong>和<strong>具身智能</strong>。'
   contact:
     email_label: "欢迎交流或合作，可以发邮件联系我："
     emails:

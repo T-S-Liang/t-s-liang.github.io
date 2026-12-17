@@ -10,7 +10,7 @@ hero:
   badges_label: "Degrees"
   tagline: ""
   paragraphs:
-    - 'Greetings! I’m a PhD student at <a href="https://www.hku.hk/">The University of Hong Kong (HKU)</a>, supervised by Prof. Han Wang. Before HKU, I obtained my undergraduate degree in Physics from <a href="https://www.whu.edu.cn/">Wuhan University (WHU)</a>. My research focuses on <strong>representation learning</strong>, <strong>generative models</strong>, and <strong>embodied AI</strong>.'
+    - 'Greetings! I’m a PhD student at <a href="https://www.hku.hk/">The University of Hong Kong (HKU)</a>. Before HKU, I obtained my undergraduate degree in Physics from <a href="https://www.whu.edu.cn/">Wuhan University (WHU)</a>. My research focuses on <strong>representation learning</strong>, <strong>generative models</strong>, and <strong>embodied AI</strong>.'
   contact:
     email_label: "I’m always happy to chat and discuss potential collaborations. Reach me via Email:"
     emails:
