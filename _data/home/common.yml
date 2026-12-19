@@ -77,7 +77,7 @@ publications:
       authors: '<u>Shuang Liang</u>†, Jing He†, Lejun Liao, Chuanmeizhi Wang, Guo Zhang, Yingcong Chen and Yuan Yuan.'
       links:
         - { label: "PDF", url: "/files/SDPose.pdf", icon: pdf }
-        - { label: "Poster", url: "/files/SDPose_WACV_Poster.jpg", icon: fa-image, blank: true }
+        - { label: "Poster", url: "/files/SDPose_WACV_Poster.jpg", icon: fa-image }
         - { label: "Oral Presentation", url: "https://www.youtube.com/watch?v=JfTzvOFwsk0", icon: "/assets/icons/youtube.svg", icon_alt: "YouTube logo", blank: true }
         - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
         - { label: "arXiv", url: "https://arxiv.org/abs/2509.24980", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
