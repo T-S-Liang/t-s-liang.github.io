@@ -1,0 +1,161 @@
+# Language-neutral homepage content: paper entries, open-source projects and
+# GitHub cards. Prose that needs translating lives in en.yml / zh.yml instead,
+# so adding a paper here updates both language versions at once.
+#
+# Resource pill icons:
+#   pdf              -> the red PDF mark
+#   window           -> Font Awesome window glyph (project pages)
+#   fa-users, ...    -> any other Font Awesome glyph, by its icon name
+#   /images/foo.svg  -> a local icon file
+#   /assets/icons/   -> locally hosted Simple Icons for common services
+#   anything else    -> a Simple Icons slug, fetched from cdn.simpleicons.org
+
+publications:
+  items:
+    - badges:
+        - text: "ICLR 2027"
+          kind: conference
+      title: "SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations"
+      authors: '<u>Shuang Liang</u>†, Lejun Liao†, Shiyuan Zhang†, Max C. Zhang, Xiaolong Luo, Han Wang, Stefano Anzellotti and Yuan Yuan.'
+      links:
+        - { label: "PDF", url: "/files/SAGE.pdf", icon: pdf }
+        - { label: "Project Page", url: "https://tsliang.top/SAGE/", icon: window }
+        - { label: "Code", url: "https://github.com/T-S-Liang/SAGE", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "arXiv", url: "https://arxiv.org/pdf/2609.39635", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
+      media:
+        kind: image
+        href: "/images/SAGE-overview.png"
+        src: "/images/SAGE-overview-690.webp"
+        width: 690
+        height: 248
+        loading: lazy
+        alt: "SAGE overview: common and salient factor decomposition, high-fidelity reconstruction, subtype discovery, and salient-conditioned generation"
+
+    - badges:
+        - text: "NeurIPS 2026 E&D"
+          kind: conference
+      title: "From Pixels to Concepts: Do Segmentation Models Understand What They Segment?"
+      authors: '<u>Shuang Liang</u>†, Zeqing Wang†, Yuxian Li†, Xihui Liu and Han Wang.'
+      links:
+        - { label: "PDF", url: "/files/CAFE.pdf", icon: pdf }
+        - { label: "Poster", url: "/files/CAFE_NeurIPS_Poster.png", icon: fa-image }
+        - { label: "Project Page", url: "https://tsliang.top/CAFE/", icon: window }
+        - { label: "Code", url: "https://github.com/T-S-Liang/CAFE", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "Dataset", url: "https://huggingface.co/datasets/teemosliang/CAFE", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2605.09591", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
+      media:
+        kind: image
+        href: "https://tsliang.top/CAFE/"
+        src: "/images/CAFE-cases-600.webp"
+        width: 600
+        height: 556
+        alt: "Diverse CAFE test cases across SM, CC, and OC"
+
+    - badges:
+        - text: "WACV 2027"
+          kind: conference
+        - text: "ECCV Workshop 2026"
+          kind: workshop
+      title: "SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation"
+      authors: '<u>Shuang Liang</u>†, Jing He†, Lejun Liao, Chuanmeizhi Wang, Guo Zhang, Yingcong Chen and Yuan Yuan.'
+      links:
+        - { label: "PDF", url: "/files/SDPose.pdf", icon: pdf }
+        - { label: "Poster", url: "/files/SDPose_WACV_Poster.jpg", icon: fa-image }
+        - { label: "Oral Presentation", url: "https://www.youtube.com/watch?v=JfTzvOFwsk0", icon: "/assets/icons/youtube.svg", icon_alt: "YouTube logo", blank: true }
+        - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2509.24980", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
+        - { label: "Project Page", url: "https://t-s-liang.github.io/SDPose", icon: window }
+        - { label: "Demo", url: "https://huggingface.co/spaces/teemosliang/SDPose", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
+        - { label: "ComfyUI", url: "https://docs.comfy.org/tutorials/utility/pose-detection-sdpose", icon: "/images/comfy-symbol.svg", icon_alt: "ComfyUI icon" }
+        - { label: "ECCV 2026 HuMoWM Workshop", url: "https://human-motion-world-model.github.io/", icon: fa-users }
+        - {
+            label: "HF downloads / mo",
+            url: "https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose",
+            mark_text: "210k",
+            mark_kind: downloads,
+            hf_model: "Comfy-Org/SDPose",
+            title: "Comfy-Org/SDPose · downloads last month on Hugging Face",
+            blank: true
+          }
+        - {
+            label: "Aggregated downloads",
+            url: "https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose",
+            mark_text: "724k",
+            mark_kind: downloads,
+            pulse_model: "Comfy-Org/SDPose",
+            pulse_field: "fam_all",
+            title: "SDPose family · aggregated downloads all time via Model Pulse",
+            blank: true
+          }
+        - {
+            label: "GitHub stars",
+            url: "https://github.com/T-S-Liang/SDPose-OOD/stargazers",
+            mark_text: "183",
+            mark_kind: stars,
+            github_repo: "T-S-Liang/SDPose-OOD",
+            title: "T-S-Liang/SDPose-OOD · stars on GitHub",
+            blank: true
+          }
+        - {
+            label: "ComfyUI Node stars",
+            url: "https://github.com/judian17/ComfyUI-SDPose-OOD/stargazers",
+            mark_text: "322",
+            mark_kind: stars,
+            github_repo: "judian17/ComfyUI-SDPose-OOD",
+            title: "judian17/ComfyUI-SDPose-OOD · stars on GitHub",
+            blank: true
+          }
+      media:
+        kind: grid
+        items:
+          - { src: "/images/SDPose_1.webp", href: "/images/SDPose_1.gif", width: 240, height: 320, alt: "SDPose animation 1" }
+          - { src: "/images/SDPose_2.webp", href: "/images/SDPose_2.gif", width: 240, height: 320, alt: "SDPose animation 2" }
+          - { src: "/images/SDPose_3.webp", href: "/images/SDPose_3.gif", width: 240, height: 320, alt: "SDPose animation 3" }
+          - { src: "/images/SDPose_4.webp", href: "/images/SDPose_4.gif", width: 240, height: 320, alt: "SDPose animation 4" }
+
+projects:
+  github_url: "https://github.com/t-s-liang"
+  items:
+    - logo: "/images/SDPose-logo-300.webp"
+      logo_alt: "SDPose logo"
+      title: "SDPose: Exploiting Diffusion Priors for Out-of-Domain and Robust Pose Estimation"
+      url: "https://github.com/t-s-liang/SDPose-OOD"
+      stats:
+        - href: "https://github.com/t-s-liang/SDPose-OOD/stargazers"
+          src: "https://img.shields.io/github/stars/t-s-liang/SDPose-OOD?style=social&label=Repo"
+          alt: "Stars of the SDPose-OOD repository"
+        - href: "https://github.com/t-s-liang/SDPose-OOD/network/members"
+          src: "https://img.shields.io/github/forks/t-s-liang/SDPose-OOD?style=social&label=Fork"
+          alt: "Forks of the SDPose-OOD repository"
+        - href: "https://github.com/judian17/ComfyUI-SDPose-OOD/stargazers"
+          src: "https://img.shields.io/github/stars/judian17/ComfyUI-SDPose-OOD?style=social&label=ComfyUI%20Node"
+          alt: "Stars of the ComfyUI-SDPose-OOD community node"
+      links:
+        - { label: "Code", url: "https://github.com/T-S-Liang/SDPose-OOD", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "PDF", url: "/files/SDPose.pdf", icon: pdf }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2509.24980", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
+        - { label: "Project Page", url: "https://t-s-liang.github.io/SDPose", icon: window }
+        - { label: "Demo", url: "https://huggingface.co/spaces/teemosliang/SDPose", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
+        - { label: "ComfyUI", url: "https://docs.comfy.org/tutorials/utility/pose-detection-sdpose", icon: "/images/comfy-symbol.svg", icon_alt: "ComfyUI icon" }
+
+    - logo: "/images/CAFE-logo-300.webp"
+      logo_alt: "CAFE logo"
+      title: "CAFE: Counterfactual Attribute Factuality Evaluation"
+      url: "https://github.com/T-S-Liang/CAFE"
+      stats:
+        - href: "https://github.com/T-S-Liang/CAFE/stargazers"
+          src: "https://img.shields.io/github/stars/T-S-Liang/CAFE?style=social&label=Repo"
+          alt: "Stars of the CAFE repository"
+        - href: "https://github.com/T-S-Liang/CAFE/network/members"
+          src: "https://img.shields.io/github/forks/T-S-Liang/CAFE?style=social&label=Fork"
+          alt: "Forks of the CAFE repository"
+      links:
+        - { label: "PDF", url: "/files/CAFE.pdf", icon: pdf }
+        - { label: "Project Page", url: "https://tsliang.top/CAFE/", icon: window }
+        - { label: "Code", url: "https://github.com/T-S-Liang/CAFE", icon: "/assets/icons/github.svg", icon_alt: "GitHub logo" }
+        - { label: "Dataset", url: "https://huggingface.co/datasets/teemosliang/CAFE", icon: "/assets/icons/huggingface.svg", icon_alt: "Hugging Face logo" }
+        - { label: "arXiv", url: "https://arxiv.org/abs/2605.09591", icon: "/assets/icons/arxiv.svg", icon_alt: "arXiv logo" }
+
+github_stats:
+  - "https://raw.githubusercontent.com/T-S-Liang/github-stats/master/generated/overview.svg"
+  - "https://raw.githubusercontent.com/T-S-Liang/github-stats/master/generated/languages.svg"

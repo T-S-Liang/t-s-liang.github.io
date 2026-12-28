@@ -1,0 +1,180 @@
+{%- comment -%}
+Homepage body, shared by the English (/) and Chinese (/zh/) versions.
+Copy comes from _data/home/<page.lang>.yml, papers and projects from
+_data/home/common.yml. Styling lives in _sass/_home.scss and only applies
+where the page sets body_class: home-page.
+{%- endcomment -%}
+{% assign t = site.data.home[page.lang] %}
+{% assign c = site.data.home.common %}
+{% assign author = site.author %}
+{% assign labels = t.profile.labels %}
+
+<div class="home-home">
+  <!-- ================= Profile ================= -->
+  <header class="home-profile">
+    <div class="home-profile-info">
+      <h1>{{ t.hero.name }} <span class="home-cn-name">{{ t.hero.name_alt }}</span></h1>
+      <p class="home-affiliation">{{ t.hero.affiliation }}</p>
+      <p class="home-profile-links">
+        {% if author.email %}
+        <a href="mailto:{{ author.email }}"><i class="fa fa-fw fa-envelope" aria-hidden="true"></i> {{ labels.email | default: "E-mail" }}</a>
+        {% endif %}
+        {% if author.googlescholar %}
+        <a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> {{ labels.googlescholar | default: "Google Scholar" }}</a>
+        {% endif %}
+        {% if author.github %}
+        <a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> {{ labels.github | default: "GitHub" }}</a>
+        {% endif %}
+        {% if author.twitter %}
+        <a href="https://x.com/{{ author.twitter }}"><svg class="home-x-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> {{ labels.twitter | default: "X" }}</a>
+        {% endif %}
+        {% if author.linkedin %}
+        <a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> {{ labels.linkedin | default: "LinkedIn" }}</a>
+        {% endif %}
+      </p>
+    </div>
+    {% if author.avatar %}
+    <img class="home-avatar" src="/images/{{ author.avatar }}"{% if author.avatar contains '-600.webp' %} srcset="{{ author.avatar | prepend: '/images/' | replace: '-600.webp', '-400.webp' }} 400w, /images/{{ author.avatar }} 600w" sizes="185px"{% endif %} width="185" height="185" alt="{{ t.hero.name }}">
+    {% endif %}
+  </header>
+
+  <!-- ================= Biography ================= -->
+  <h2 class="home-section-title">{{ t.hero.title }}</h2>
+  {% for paragraph in t.hero.paragraphs %}
+  <p class="home-bio">{{ paragraph }}</p>
+  {% endfor %}
+  <div class="home-contact">
+    <span><i class="fa fa-fw fa-envelope" aria-hidden="true"></i> {{ t.hero.contact.email_label }} {% for address in t.hero.contact.emails %}<a href="mailto:{{ address }}">{{ address }}</a>{% unless forloop.last %}{{ t.hero.contact.email_separator }}{% endunless %}{% endfor %}</span>
+    <p><span class="contact-inline-icon"><img src="/images/wechat.svg" alt="WeChat logo"></span> {{ t.hero.contact.wechat }}</p>
+  </div>
+
+  <!-- ================= News ================= -->
+  <h2 class="home-section-title">{{ t.news.title }}</h2>
+  <div aria-label="{{ t.news.aria_label }}">
+    <ul class="home-news" id="home-news-list">
+      {% for item in t.news.items %}
+      <li>
+        <span class="home-news-date">{{ item.date }}</span>
+        <span class="home-news-tag">{{ item.tag }}</span> {{ item.body }}
+      </li>
+      {% endfor %}
+      {% for item in t.news.earlier %}
+      <li class="home-news-more">
+        <span class="home-news-date">{{ item.date }}</span>
+        <span class="home-news-tag">{{ item.tag }}</span> {{ item.body }}
+      </li>
+      {% endfor %}
+    </ul>
+    {% if t.news.earlier and t.news.earlier.size > 0 %}
+    <button class="home-news-toggle" type="button" data-more="{{ t.news.more_label }}" data-less="{{ t.news.less_label }}" onclick="toggleHomeNews(this)">
+      {{ t.news.more_label }} <i class="fa fa-angle-down" aria-hidden="true"></i>
+    </button>
+    {% endif %}
+  </div>
+
+  <!-- ================= Education ================= -->
+  <h2 class="home-section-title">{{ t.education.title }}</h2>
+  <div class="home-exp-list">
+    {% for item in t.education.items %}
+    <div class="home-exp">
+      <div class="home-exp-logo">
+        <img loading="lazy" decoding="async" src="{{ item.logo }}" alt="{{ item.logo_alt }}">
+      </div>
+      <div class="home-exp-content">
+        <div class="home-exp-head">
+          <span class="home-exp-title">{{ item.heading }}</span>
+          {% if item.date %}<span class="home-exp-date">{{ item.date }}</span>{% endif %}
+        </div>
+        {% for line in item.lines %}
+        <div class="home-exp-sub">{{ line }}</div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- ================= Industrial Experience ================= -->
+  <h2 class="home-section-title">{{ t.industry.title }}</h2>
+  <div class="home-exp-list">
+    {% for item in t.industry.items %}
+    <div class="home-exp">
+      <div class="home-exp-logo">
+        <img loading="lazy" decoding="async" src="{{ item.logo }}" alt="{{ item.logo_alt }}">
+      </div>
+      <div class="home-exp-content">
+        <div class="home-exp-head">
+          <span class="home-exp-title">{{ item.heading }}</span>
+          {% if item.date %}<span class="home-exp-date">{{ item.date }}</span>{% endif %}
+        </div>
+        {% for line in item.lines %}
+        <div class="home-exp-sub">{{ line }}</div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- ================= Featured Publications ================= -->
+  <h2 class="home-section-title">{{ t.publications.title }}</h2>
+  <p class="home-note">{{ t.publications.lead }}</p>
+
+  {% for paper in c.publications.items %}
+  <div class="home-pub">
+    <div class="home-pub-thumb{% if paper.media.kind == 'grid' %} home-pub-thumb--grid{% endif %}">
+      {% if paper.media.kind == 'grid' %}
+      <div class="home-pub-grid">
+        {% for shot in paper.media.items %}
+        <a href="{{ shot.href | default: shot.src }}">
+          <img src="{{ shot.src }}" alt="{{ shot.alt }}" width="{{ shot.width }}" height="{{ shot.height }}" loading="lazy" decoding="async">
+        </a>
+        {% endfor %}
+      </div>
+      {% else %}
+      <a href="{{ paper.media.href }}">
+        <img src="{{ paper.media.src }}"{% if paper.media.alt %} alt="{{ paper.media.alt }}"{% endif %}{% if paper.media.width %} width="{{ paper.media.width }}" height="{{ paper.media.height }}"{% endif %} loading="lazy" decoding="async">
+      </a>
+      {% endif %}
+    </div>
+    <div class="home-pub-content">
+      <div class="home-pub-title">{{ paper.title }}</div>
+      <div class="home-pub-author">{{ paper.authors }}</div>
+      <div class="home-pub-conf">
+        {% for badge in paper.badges %}<span class="venue-badge{% if badge.kind %} venue-badge--{{ badge.kind }}{% endif %}">{{ badge.text }}{% if badge.note %} <span class="venue-badge__note">{{ badge.note }}</span>{% endif %}</span>{% endfor %}
+      </div>
+      <div class="home-pub-links">
+        {% include home/pills.html links=paper.links %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+
+  <!-- ================= Teaching and Review Services ================= -->
+  <h2 class="home-section-title">{{ t.teaching.title }}</h2>
+  <ul class="home-timeline">
+    {% for course in t.teaching.items %}
+    <li>
+      <span>{{ course.text }}</span>
+      <span class="home-year">{{ course.when }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <!-- ================= Interesting Facts ================= -->
+  <h2 class="home-section-title">{{ t.facts.title }}</h2>
+  <ul class="home-compact-list">
+    {% for fact in t.facts.items %}
+    <li>{{ fact }}</li>
+    {% endfor %}
+  </ul>
+</div>
+
+<script>
+function toggleHomeNews(btn) {
+  var list = document.getElementById('home-news-list');
+  if (!list) return;
+  var expanded = list.classList.toggle('expanded');
+  var label = expanded ? btn.getAttribute('data-less') : btn.getAttribute('data-more');
+  var icon = expanded ? 'fa-angle-up' : 'fa-angle-down';
+  btn.innerHTML = label + ' <i class="fa ' + icon + '" aria-hidden="true"></i>';
+}
+</script>

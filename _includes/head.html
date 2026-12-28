@@ -1,0 +1,43 @@
+{% include base_path %}
+
+<meta charset="utf-8">
+
+{% include seo.html %}
+
+{% assign avatar_author = site.author %}
+{% if page.author and site.data.authors[page.author] %}{% assign avatar_author = site.data.authors[page.author] %}{% endif %}
+{% if page.author_profile and avatar_author.avatar == 'profile-600.webp' %}
+<link rel="preload" as="image" href="{{ '/images/profile-400.webp' | relative_url }}" imagesrcset="{{ '/images/profile-400.webp' | relative_url }} 400w, {{ '/images/profile-600.webp' | relative_url }} 600w" imagesizes="300px" fetchpriority="high">
+{% endif %}
+
+<link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
+
+{% if page.lang_alt and site.lang_switch %}
+<link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{% if page.lang == 'zh' %}en{% else %}zh{% endif %}" href="{{ page.lang_alt | absolute_url }}">
+{% endif %}
+
+<!-- http://t.co/dKP3o1e -->
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<script>
+  // Runs before first paint so a stored dark preference never flashes white.
+  (function () {
+    try {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}?v={{ site.time | date: '%s' }}">
+
+<meta http-equiv="cleartype" content="on">
