@@ -69,20 +69,6 @@ publications:
         - { label: "ComfyUI", url: "https://docs.comfy.org/tutorials/utility/pose-detection-sdpose", icon: "/images/comfy-symbol.svg", icon_alt: "ComfyUI icon" }
         - { label: "ECCV 2026 HuMoWM Workshop", url: "https://human-motion-world-model.github.io/", icon: fa-users }
         - {
-            label: "Model Pulse all-time downloads",
-            url: "https://huggingface.co/spaces/tardellirs/model-pulse?model=Comfy-Org/SDPose",
-            badge_img: "https://modelpulse.ifsp.dev/badge/Comfy-Org/SDPose.svg?metric=all",
-            title: "Comfy-Org/SDPose · all-time downloads on Model Pulse",
-            blank: true
-          }
-        - {
-            label: "Model Pulse monthly downloads",
-            url: "https://huggingface.co/spaces/tardellirs/model-pulse?model=Comfy-Org/SDPose",
-            badge_img: "https://modelpulse.ifsp.dev/badge/Comfy-Org/SDPose.svg",
-            title: "Comfy-Org/SDPose · monthly downloads on Model Pulse",
-            blank: true
-          }
-        - {
             label: "GitHub stars",
             url: "https://github.com/T-S-Liang/SDPose-OOD/stargazers",
             mark_text: "183",
@@ -98,6 +84,20 @@ publications:
             mark_kind: stars,
             github_repo: "judian17/ComfyUI-SDPose-OOD",
             title: "judian17/ComfyUI-SDPose-OOD · stars on GitHub",
+            blank: true
+          }
+        - {
+            label: "Model Pulse all-time downloads",
+            url: "https://huggingface.co/spaces/tardellirs/model-pulse?model=Comfy-Org/SDPose",
+            badge_img: "https://modelpulse.ifsp.dev/badge/Comfy-Org/SDPose.svg?metric=all",
+            title: "Comfy-Org/SDPose · all-time downloads on Model Pulse",
+            blank: true
+          }
+        - {
+            label: "Model Pulse monthly downloads",
+            url: "https://huggingface.co/spaces/tardellirs/model-pulse?model=Comfy-Org/SDPose",
+            badge_img: "https://modelpulse.ifsp.dev/badge/Comfy-Org/SDPose.svg",
+            title: "Comfy-Org/SDPose · monthly downloads on Model Pulse",
             blank: true
           }
       media:
