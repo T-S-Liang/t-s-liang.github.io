@@ -1,0 +1,59 @@
+{% assign cite_year = page.date | date: "%Y" %}
+{% assign cite_month = page.date | date: "%b" %}
+{% assign cite_slug = page.slug | default: page.url | split: "/" | last | split: "-" | first | downcase %}
+{% assign cite_key = page.citation_key | default: "liang" | append: cite_year | append: cite_slug %}
+{% if page.citation_key %}{% assign cite_key = page.citation_key %}{% endif %}
+{% assign cite_title = page.title | markdownify | strip_html | strip_newlines | strip %}
+{% assign cite_url = page.url | absolute_url %}
+{% assign cite_author = site.name | default: "Shuang Liang" %}
+
+<section class="post-citation" aria-label="Citation">
+  <div class="post-citation__header">
+    <h2 class="post-citation__heading">Citation</h2>
+    <button type="button" class="post-citation__copy" onclick="copyPostBibtex(this)" aria-label="Copy BibTeX citation">Copy BibTeX</button>
+  </div>
+  <p class="post-citation__text">
+    If you find this post helpful, please cite it as:<br>
+    {{ cite_author }}. "{{ cite_title }}." <em>{{ cite_author }}'s Blog</em> ({{ cite_month }} {{ cite_year }}). <a href="{{ cite_url }}">{{ cite_url }}</a>
+  </p>
+  <pre class="post-citation__bibtex"><code>@misc{ {{- cite_key -}},
+  author       = { {{- cite_author -}} },
+  title        = { {{- cite_title -}} },
+  howpublished = { {{- cite_author -}}'s Blog},
+  year         = { {{- cite_year -}} },
+  month        = { {{- cite_month -}} },
+  url          = { {{- cite_url -}} }
+}</code></pre>
+</section>
+
+<script>
+function copyPostBibtex(btn) {
+  var code = btn.closest('.post-citation').querySelector('code');
+  if (!code) return;
+  var text = code.textContent;
+  function done() {
+    var orig = btn.textContent;
+    btn.textContent = 'Copied!';
+    btn.classList.add('is-copied');
+    setTimeout(function () {
+      btn.textContent = orig;
+      btn.classList.remove('is-copied');
+    }, 1800);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(fallback);
+  } else {
+    fallback();
+  }
+  function fallback() {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+}
+</script>

@@ -1394,6 +1394,90 @@ a.post-pager__item:hover .post-pager__label {
   cursor: default;
 }
 
+/* Automatic Citation block at the end of blog posts. */
+.post-citation {
+  clear: both;
+  margin-top: 2.5rem;
+  padding: 18px 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface-raised);
+}
+
+.post-citation__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.post-citation__heading {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 1rem !important;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+
+.post-citation__copy {
+  padding: 4px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.post-citation__copy:hover,
+.post-citation__copy.is-copied {
+  border-color: var(--pill-hover-border);
+  background: var(--pill-hover);
+  color: var(--accent);
+}
+
+.post-citation__text {
+  margin: 0 0 12px !important;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.post-citation__text a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.post-citation__text a:hover {
+  text-decoration: underline;
+}
+
+.post-citation__bibtex {
+  margin: 0 !important;
+  padding: 12px 14px !important;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-soft) !important;
+  color: var(--ink) !important;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  overflow-x: auto;
+}
+
+.post-citation__bibtex code {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-size: inherit !important;
+}
+
 @media (max-width: 640px) {
   .post-pager {
     grid-template-columns: 1fr;
