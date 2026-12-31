@@ -1,16 +1,28 @@
 {% include base_path %}
 
 {% if page.previous or page.next %}
-  <nav class="pagination">
+  <nav class="post-pager" aria-label="Post navigation">
     {% if page.previous %}
-      <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      <a href="{{ base_path }}{{ page.previous.url }}" class="post-pager__item post-pager__item--prev">
+        <span class="post-pager__label">&larr; {{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</span>
+        <span class="post-pager__title">{{ page.previous.title | markdownify | strip_html }}</span>
+      </a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      <span class="post-pager__item post-pager__item--prev post-pager__item--disabled" aria-disabled="true">
+        <span class="post-pager__label">&larr; {{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</span>
+        <span class="post-pager__title">&mdash;</span>
+      </span>
     {% endif %}
     {% if page.next %}
-      <a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+      <a href="{{ base_path }}{{ page.next.url }}" class="post-pager__item post-pager__item--next">
+        <span class="post-pager__label">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }} &rarr;</span>
+        <span class="post-pager__title">{{ page.next.title | markdownify | strip_html }}</span>
+      </a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+      <span class="post-pager__item post-pager__item--next post-pager__item--disabled" aria-disabled="true">
+        <span class="post-pager__label">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }} &rarr;</span>
+        <span class="post-pager__title">&mdash;</span>
+      </span>
     {% endif %}
   </nav>
 {% endif %}
